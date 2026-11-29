@@ -1,26 +1,26 @@
 {
-  "ts": "20261114_0101",
-  "ingested": 56,
-  "s2_pre_filter": 19,
-  "s3_relevance": 14,
+  "ts": "20261129_0101",
+  "ingested": 119,
+  "s2_pre_filter": 25,
+  "s3_relevance": 18,
   "s4_dedup_early": 0,
-  "gesammelt": 21,
-  "geschichten_neu": 18,
-  "s5_archiv_doppelt": 0,
+  "gesammelt": 69,
+  "geschichten_neu": 46,
+  "s5_archiv_doppelt": 6,
   "s5_zusammengefuehrt": 0,
-  "s6_aussortiert": 14,
+  "s6_aussortiert": 42,
   "s7_geschrieben": 2,
-  "s7_verworfen": 2,
-  "s5_fulltext_fail": 5,
+  "s7_verworfen": 3,
+  "s5_fulltext_fail": 19,
   "s8_qa_rejected": 0,
-  "published": 2,
+  "published": 1,
   "s5_ohne_bezug": 2,
-  "s5_randthema": 1,
+  "s5_randthema": 2,
   "kosten": {
     "lauf_usd": 0.0,
-    "lauf_budget_usd": 0.1338,
+    "lauf_budget_usd": 1.04,
     "heute_usd": 0.0,
-    "monat_usd": 0.5262,
+    "monat_usd": 2.2007,
     "monatsbudget_usd": 23.0,
     "aufrufe": {
       "konferenz (abo)": {
@@ -28,7 +28,7 @@
         "usd": 0.0
       },
       "dublette (abo)": {
-        "anzahl": 9,
+        "anzahl": 5,
         "usd": 0.0
       },
       "schreiben (abo)": {
@@ -41,27 +41,27 @@
     "abo_tokens": {
       "konferenz": {
         "aufrufe": 1,
-        "ein": 3595,
-        "cache_schreiben": 0,
+        "ein": 10,
+        "cache_schreiben": 5280,
         "cache_lesen": 0,
-        "aus": 4781,
-        "api_wert_usd": 0.0275
+        "aus": 10506,
+        "api_wert_usd": 0.0631
       },
       "dublette": {
-        "aufrufe": 9,
-        "ein": 18,
-        "cache_schreiben": 10207,
+        "aufrufe": 5,
+        "ein": 10,
+        "cache_schreiben": 6330,
         "cache_lesen": 0,
-        "aus": 162,
-        "api_wert_usd": 0.0425
+        "aus": 451,
+        "api_wert_usd": 0.0298
       },
       "schreiben": {
         "aufrufe": 2,
         "ein": 4,
-        "cache_schreiben": 11960,
+        "cache_schreiben": 15075,
         "cache_lesen": 1362,
-        "aus": 2187,
-        "api_wert_usd": 0.0699
+        "aus": 2786,
+        "api_wert_usd": 0.0883
       }
     }
   }
