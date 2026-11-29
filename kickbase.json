@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:01:31.635131+00:00",
+  "updated": "2026-11-29T05:01:33.492237+00:00",
   "teuerste": [
     {
       "name": "Michael Olise",
@@ -61,12 +61,22 @@
     {
       "name": "Joshua Kimmich",
       "logo": "logos/bayern.png",
-      "pts": 1952
+      "pts": 1950
     },
     {
       "name": "Antonio Nusa",
       "logo": "logos/leipzig.png",
       "pts": 1883
+    },
+    {
+      "name": "Aleksandar Pavlović",
+      "logo": "logos/bayern.png",
+      "pts": 1767
+    },
+    {
+      "name": "Maximilian Mittelstädt",
+      "logo": "logos/stuttgart.png",
+      "pts": 1730
     },
     {
       "name": "Niclas Füllkrug",
@@ -84,11 +94,6 @@
       "pts": 1658
     },
     {
-      "name": "Aleksandar Pavlović",
-      "logo": "logos/bayern.png",
-      "pts": 1605
-    },
-    {
       "name": "Patrik Schick",
       "logo": "logos/leverkusen.png",
       "pts": 1597
@@ -97,23 +102,33 @@
       "name": "Aleix García",
       "logo": "logos/leverkusen.png",
       "pts": 1569
-    },
-    {
-      "name": "Maximilian Mittelstädt",
-      "logo": "logos/stuttgart.png",
-      "pts": 1557
     }
   ],
   "effizienz": [
+    {
+      "name": "Mario Götze",
+      "logo": "logos/frankfurt.png",
+      "eff": 300.19
+    },
     {
       "name": "Alessio Castro-Montes",
       "logo": "logos/koeln.png",
       "eff": 249.28
     },
     {
+      "name": "Woo-Yeong Jeong",
+      "logo": "logos/union.png",
+      "eff": 240.99
+    },
+    {
+      "name": "Steffen Tigges",
+      "logo": "logos/paderborn.png",
+      "eff": 225.06
+    },
+    {
       "name": "Tim Skarke",
       "logo": "logos/union.png",
-      "eff": 230.22
+      "eff": 219.6
     },
     {
       "name": "Lukas Ullrich",
@@ -121,14 +136,14 @@
       "eff": 210.36
     },
     {
-      "name": "Woo-Yeong Jeong",
-      "logo": "logos/union.png",
-      "eff": 204.16
-    },
-    {
       "name": "Lukas Kübler",
       "logo": "logos/freiburg.png",
       "eff": 193.18
+    },
+    {
+      "name": "Marius Bülter",
+      "logo": "logos/koeln.png",
+      "eff": 183.91
     },
     {
       "name": "Isac Lidberg",
@@ -139,21 +154,6 @@
       "name": "Rodrigo Ribeiro",
       "logo": "logos/augsburg.png",
       "eff": 176.08
-    },
-    {
-      "name": "Nicolas Seiwald",
-      "logo": "logos/leipzig.png",
-      "eff": 165.6
-    },
-    {
-      "name": "Timo Becker",
-      "logo": "logos/schalke.png",
-      "eff": 160.5
-    },
-    {
-      "name": "Laurin Ulrich",
-      "logo": "logos/paderborn.png",
-      "eff": 157.98
     }
   ],
   "raketen": [
@@ -500,6 +500,13 @@
       "faktor": 2.45
     },
     {
+      "name": "Mario Götze",
+      "logo": "logos/frankfurt.png",
+      "mw": 1102636,
+      "fair": 2502132,
+      "faktor": 2.27
+    },
+    {
       "name": "Loris Karius",
       "logo": "logos/schalke.png",
       "mw": 15655208,
@@ -519,13 +526,6 @@
       "mw": 26078782,
       "fair": 54968683,
       "faktor": 2.11
-    },
-    {
-      "name": "Timo Becker",
-      "logo": "logos/schalke.png",
-      "mw": 3482852,
-      "fair": 7077617,
-      "faktor": 2.03
     }
   ],
   "verletzt": [
@@ -713,6 +713,13 @@
       "vor": 93
     },
     {
+      "name": "Eric Martel",
+      "logo": "logos/mainz.png",
+      "diff": -56,
+      "ap": 21,
+      "vor": 77
+    },
+    {
       "name": "Kevin Diks",
       "logo": "logos/gladbach.png",
       "diff": -54,
@@ -725,13 +732,6 @@
       "diff": -47,
       "ap": 169,
       "vor": 216
-    },
-    {
-      "name": "Nicolas Seiwald",
-      "logo": "logos/leipzig.png",
-      "diff": -47,
-      "ap": 39,
-      "vor": 86
     }
   ],
   "torwart": [
@@ -833,7 +833,7 @@
       "ap": 133
     },
     {
-      "name": "Alphonso Davies",
+      "name": "Jonathan Tah",
       "logo": "logos/bayern.png",
       "ap": 126
     }
