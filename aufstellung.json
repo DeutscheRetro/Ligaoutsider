@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:02:31.313344+00:00",
+ "updated": "2026-12-02T00:02:25.366816+00:00",
  "spieltag": 12,
  "partien": [
   {
@@ -90,6 +90,16 @@
     ],
     "abw": [
      {
+      "name": "Nathaniel Brown",
+      "nr": "11",
+      "ampel": "gruen",
+      "grund": "7 von 11 Einsätzen in der Startelf · Ø 60 min",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Linker Verteidiger",
+      "prozent": 92
+     },
+     {
       "name": "Min-jae Kim",
       "nr": "3",
       "ampel": "gruen",
@@ -108,16 +118,6 @@
       "reihe": "abw",
       "pos": "Innenverteidiger",
       "prozent": 80
-     },
-     {
-      "name": "Nathaniel Brown",
-      "nr": "11",
-      "ampel": "gruen",
-      "grund": "7 von 11 Einsätzen in der Startelf · Ø 60 min",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Linker Verteidiger",
-      "prozent": 76
      },
      {
       "name": "Josip Stanisic",
@@ -197,26 +197,6 @@
    },
    "bank": [
     {
-     "name": "Dayot Upamecano",
-     "nr": "2",
-     "ampel": "gruen",
-     "grund": "10 von 10 Einsätzen in der Startelf · Ø 91 min · 1 Spiel ohne Einsatz",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 39
-    },
-    {
-     "name": "Jonas Urbig",
-     "nr": "40",
-     "ampel": "gruen",
-     "grund": "6 von 7 Einsätzen in der Startelf · Ø 91 min · 4 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "tw",
-     "pos": "Torwart",
-     "prozent": 34
-    },
-    {
      "name": "Sacha Boey",
      "nr": "23",
      "ampel": "gruen",
@@ -234,7 +214,7 @@
      "news": "",
      "reihe": "st",
      "pos": "Rechtsaußen",
-     "prozent": 15
+     "prozent": 16
     },
     {
      "name": "Alphonso Davies",
@@ -247,7 +227,28 @@
      "prozent": 13
     }
    ],
-   "fraglich": [],
+   "fraglich": [
+    {
+     "name": "Dayot Upamecano",
+     "nr": "2",
+     "ampel": "gelb",
+     "grund": "Angeschlagen - übersteht DFB-Pokalspiel nicht unbeschadet",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 27
+    },
+    {
+     "name": "Jonas Urbig",
+     "nr": "40",
+     "ampel": "gelb",
+     "grund": "Nach Zusammenprall - im DFB-Pokal angeschlagen ausgewechselt",
+     "news": "",
+     "reihe": "tw",
+     "pos": "Torwart",
+     "prozent": 24
+    }
+   ],
    "ausfall": [
     {
      "name": "Michael Olise",
@@ -263,8 +264,8 @@
      "name": "Joshua Kimmich",
      "nr": "6",
      "ampel": "rot",
-     "grund": "Rote Karte, Sperre droht",
-     "news": "artikel/kimmich-nach-rot-sperre-droht-im-dfb-pokal-darf-er-spielen-3b12232f0d.html",
+     "grund": "Gesperrt nach Roter Karte in Hamburg",
+     "news": "artikel/bayern-gewinnt-6-1-gegen-hertha-urbig-verletzt-ausgewechselt-7464d9e710.html",
      "reihe": "mf",
      "pos": "Defensives Mittelfeld",
      "prozent": 0
@@ -300,16 +301,6 @@
      "prozent": 0
     },
     {
-     "name": "Ismael Saibari",
-     "nr": "34",
-     "ampel": "rot",
-     "grund": "Langzeitausfall",
-     "news": "artikel/bayern-vor-hsv-spiel-kompany-setzt-auf-die-mannschaft-76f20564fa.html",
-     "reihe": "mf",
-     "pos": "Offensives Mittelfeld",
-     "prozent": 0
-    },
-    {
      "name": "Serge Gnabry",
      "nr": "7",
      "ampel": "rot",
@@ -317,6 +308,16 @@
      "news": "",
      "reihe": "st",
      "pos": "Hängende Spitze",
+     "prozent": 0
+    },
+    {
+     "name": "Ismael Saibari",
+     "nr": "34",
+     "ampel": "rot",
+     "grund": "Langzeitausfall",
+     "news": "artikel/bayern-vor-hsv-spiel-kompany-setzt-auf-die-mannschaft-76f20564fa.html",
+     "reihe": "mf",
+     "pos": "Offensives Mittelfeld",
      "prozent": 0
     },
     {
@@ -599,16 +600,6 @@
       "prozent": 97
      },
      {
-      "name": "Julian Ryerson",
-      "nr": "26",
-      "ampel": "gruen",
-      "grund": "7 von 10 Einsätzen in der Startelf · Ø 69 min · 1 Spiel ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Rechter Verteidiger",
-      "prozent": 92
-     },
-     {
       "name": "Joane Gadou",
       "nr": "22",
       "ampel": "gruen",
@@ -617,6 +608,16 @@
       "reihe": "abw",
       "pos": "Innenverteidiger",
       "prozent": 80
+     },
+     {
+      "name": "Julian Ryerson",
+      "nr": "26",
+      "ampel": "gruen",
+      "grund": "7 von 10 Einsätzen in der Startelf · Ø 69 min · 1 Spiel ohne Einsatz",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Rechter Verteidiger",
+      "prozent": 76
      }
     ],
     "mf": [
@@ -631,6 +632,16 @@
       "prozent": 97
      },
      {
+      "name": "Jobe Bellingham",
+      "nr": "7",
+      "ampel": "gruen",
+      "grund": "9 von 11 Einsätzen in der Startelf · Ø 75 min",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Zentrales Mittelfeld",
+      "prozent": 95
+     },
+     {
       "name": "Joey Veerman",
       "nr": "25",
       "ampel": "gruen",
@@ -639,16 +650,6 @@
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
       "prozent": 88
-     },
-     {
-      "name": "Jobe Bellingham",
-      "nr": "7",
-      "ampel": "gruen",
-      "grund": "9 von 11 Einsätzen in der Startelf · Ø 75 min",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Zentrales Mittelfeld",
-      "prozent": 79
      }
     ],
     "st": [
@@ -1972,7 +1973,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Rechtes Mittelfeld",
-      "prozent": 64
+      "prozent": 63
      }
     ],
     "st": [
@@ -2674,16 +2675,6 @@
      "prozent": 38
     },
     {
-     "name": "Gideon Mensah",
-     "nr": "14",
-     "ampel": "gruen",
-     "grund": "4 von 4 Einsätzen in der Startelf · Ø 88 min · 7 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Linker Verteidiger",
-     "prozent": 32
-    },
-    {
      "name": "Isak Jóhannesson",
      "nr": "8",
      "ampel": "gruen",
@@ -2692,6 +2683,16 @@
      "reihe": "mf",
      "pos": "Zentrales Mittelfeld",
      "prozent": 29
+    },
+    {
+     "name": "Gideon Mensah",
+     "nr": "14",
+     "ampel": "gruen",
+     "grund": "4 von 4 Einsätzen in der Startelf · Ø 88 min · 7 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
+     "prozent": 19
     },
     {
      "name": "Ron-Robert Zieler",
@@ -3433,7 +3434,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Rechter Verteidiger",
-      "prozent": 76
+      "prozent": 75
      },
      {
       "name": "Mario Vuskovic",
