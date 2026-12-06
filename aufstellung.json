@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-06T14:02:16.946317+00:00",
+ "updated": "2026-12-06T15:33:14.394992+00:00",
  "spieltag": 12,
  "partien": [
-  {
-   "heim": "FC Schalke 04",
-   "gast": "Borussia Dortmund",
-   "anstoss": "2026-12-06T15:30:00",
-   "anstoss_text": "So 06.12. 15:30",
-   "spieltag": 12
-  },
   {
    "heim": "SV Elversberg",
    "gast": "VfB Stuttgart",
@@ -24,15 +17,15 @@
    "spieltag": 13
   },
   {
-   "heim": "1. FC Köln",
-   "gast": "RB Leipzig",
+   "heim": "Borussia Dortmund",
+   "gast": "FC Augsburg",
    "anstoss": "2026-12-12T15:30:00",
    "anstoss_text": "Sa 12.12. 15:30",
    "spieltag": 13
   },
   {
-   "heim": "Borussia Dortmund",
-   "gast": "FC Augsburg",
+   "heim": "1. FC Köln",
+   "gast": "RB Leipzig",
    "anstoss": "2026-12-12T15:30:00",
    "anstoss_text": "Sa 12.12. 15:30",
    "spieltag": 13
@@ -537,10 +530,7 @@
   "Borussia Dortmund": {
    "logo": "logos/dortmund.png",
    "formation": "",
-   "quellen": [
-    "ligainsider",
-    "rotowire"
-   ],
+   "quellen": [],
    "formation_quelle": "",
    "elf": {
     "tw": [
@@ -552,20 +542,10 @@
       "news": "",
       "reihe": "tw",
       "pos": "Torwart",
-      "prozent": 97
+      "prozent": 95
      }
     ],
     "abw": [
-     {
-      "name": "Waldemar Anton",
-      "nr": "3",
-      "ampel": "gruen",
-      "grund": "10 von 11 Einsätzen in der Startelf · Ø 91 min",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Innenverteidiger",
-      "prozent": 97
-     },
      {
       "name": "Nico Schlotterbeck",
       "nr": "4",
@@ -574,7 +554,27 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 97
+      "prozent": 95
+     },
+     {
+      "name": "Daniel Svensson",
+      "nr": "24",
+      "ampel": "gruen",
+      "grund": "11 von 11 Einsätzen in der Startelf · Ø 95 min",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Linker Verteidiger",
+      "prozent": 95
+     },
+     {
+      "name": "Waldemar Anton",
+      "nr": "3",
+      "ampel": "gruen",
+      "grund": "10 von 11 Einsätzen in der Startelf · Ø 91 min",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Innenverteidiger",
+      "prozent": 92
      },
      {
       "name": "Joane Gadou",
@@ -584,17 +584,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 96
-     },
-     {
-      "name": "Ramy Bensebaini",
-      "nr": "5",
-      "ampel": "gruen",
-      "grund": "2 von 6 Einsätzen in der Startelf · Ø 44 min · 5 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Innenverteidiger",
-      "prozent": 81
+      "prozent": 85
      }
     ],
     "mf": [
@@ -606,7 +596,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 97
+      "prozent": 90
      },
      {
       "name": "Jobe Bellingham",
@@ -616,7 +606,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 95
+      "prozent": 80
      },
      {
       "name": "Joey Veerman",
@@ -626,7 +616,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 88
+      "prozent": 53
      }
     ],
     "st": [
@@ -638,7 +628,7 @@
       "news": "",
       "reihe": "st",
       "pos": "Mittelstürmer",
-      "prozent": 97
+      "prozent": 95
      },
      {
       "name": "Maximilian Beier",
@@ -647,8 +637,8 @@
       "grund": "8 von 11 Einsätzen in der Startelf · Ø 71 min",
       "news": "",
       "reihe": "st",
-      "pos": "Mittelstürmer",
-      "prozent": 94
+      "pos": "Linksaußen",
+      "prozent": 74
      },
      {
       "name": "Fábio Silva",
@@ -658,21 +648,11 @@
       "news": "",
       "reihe": "st",
       "pos": "Mittelstürmer",
-      "prozent": 84
+      "prozent": 34
      }
     ]
    },
    "bank": [
-    {
-     "name": "Daniel Svensson",
-     "nr": "24",
-     "ampel": "gruen",
-     "grund": "11 von 11 Einsätzen in der Startelf · Ø 95 min",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Linker Verteidiger",
-     "prozent": 26
-    },
     {
      "name": "Ethan Nwaneri",
      "nr": "18",
@@ -681,7 +661,37 @@
      "news": "",
      "reihe": "mf",
      "pos": "Offensives Mittelfeld",
-     "prozent": 10
+     "prozent": 33
+    },
+    {
+     "name": "Marcel Sabitzer",
+     "nr": "20",
+     "ampel": "gruen",
+     "grund": "Wadenprobleme überwunden",
+     "news": "artikel/bvb-bangt-vor-derby-um-ryerson-sabitzer-ist-zurueck-e43581abdc.html",
+     "reihe": "mf",
+     "pos": "Zentrales Mittelfeld",
+     "prozent": 26
+    },
+    {
+     "name": "Ramy Bensebaini",
+     "nr": "5",
+     "ampel": "gruen",
+     "grund": "2 von 6 Einsätzen in der Startelf · Ø 44 min · 5 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 23
+    },
+    {
+     "name": "Carney Chukwuemeka",
+     "nr": "17",
+     "ampel": "gruen",
+     "grund": "2 von 5 Einsätzen in der Startelf · Ø 36 min · 6 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Zentrales Mittelfeld",
+     "prozent": 20
     }
    ],
    "fraglich": [
@@ -693,7 +703,7 @@
      "news": "artikel/bvb-bangt-vor-derby-um-ryerson-sabitzer-ist-zurueck-e43581abdc.html",
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
-     "prozent": 11
+     "prozent": 34
     }
    ],
    "ausfall": [
@@ -1073,16 +1083,6 @@
     ],
     "abw": [
      {
-      "name": "Maximilian Mittelstädt",
-      "nr": "7",
-      "ampel": "gruen",
-      "grund": "9 von 10 Einsätzen in der Startelf · Ø 87 min · 1 Spiel ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Linker Verteidiger",
-      "prozent": 97
-     },
-     {
       "name": "Ramon Hendriks",
       "nr": "3",
       "ampel": "gruen",
@@ -1103,14 +1103,14 @@
       "prozent": 93
      },
      {
-      "name": "Josha Vagnoman",
-      "nr": "4",
+      "name": "Ameen Al-Dakhil",
+      "nr": "2",
       "ampel": "gruen",
-      "grund": "6 von 7 Einsätzen in der Startelf · Ø 81 min · 4 Spiele ohne Einsatz",
+      "grund": "0 von 1 Einsätzen in der Startelf · Ø 10 min · 10 Spiele ohne Einsatz",
       "news": "",
       "reihe": "abw",
-      "pos": "Rechter Verteidiger",
-      "prozent": 69
+      "pos": "Innenverteidiger",
+      "prozent": 75
      }
     ],
     "mf": [
@@ -1122,7 +1122,17 @@
       "news": "",
       "reihe": "mf",
       "pos": "Defensives Mittelfeld",
-      "prozent": 82
+      "prozent": 97
+     },
+     {
+      "name": "Atakan Karazor",
+      "nr": "16",
+      "ampel": "gruen",
+      "grund": "5 von 6 Einsätzen in der Startelf · Ø 68 min · 5 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Defensives Mittelfeld",
+      "prozent": 95
      },
      {
       "name": "Grischa Prömel",
@@ -1132,7 +1142,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 76
+      "prozent": 92
      },
      {
       "name": "Bilal El Khannouss",
@@ -1142,20 +1152,10 @@
       "news": "",
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
-      "prozent": 71
+      "prozent": 87
      }
     ],
     "st": [
-     {
-      "name": "Deniz Undav",
-      "nr": "26",
-      "ampel": "gruen",
-      "grund": "9 von 11 Einsätzen in der Startelf · Ø 72 min",
-      "news": "",
-      "reihe": "st",
-      "pos": "Mittelstürmer",
-      "prozent": 96
-     },
      {
       "name": "Chris Führich",
       "nr": "10",
@@ -1165,6 +1165,16 @@
       "reihe": "st",
       "pos": "Linksaußen",
       "prozent": 94
+     },
+     {
+      "name": "Ermedin Demirovic",
+      "nr": "9",
+      "ampel": "gruen",
+      "grund": "8 von 11 Einsätzen in der Startelf · Ø 66 min",
+      "news": "",
+      "reihe": "st",
+      "pos": "Mittelstürmer",
+      "prozent": 93
      },
      {
       "name": "Jamie Leweling",
@@ -1180,24 +1190,34 @@
    },
    "bank": [
     {
-     "name": "Ermedin Demirovic",
-     "nr": "9",
+     "name": "Maximilian Mittelstädt",
+     "nr": "7",
      "ampel": "gruen",
-     "grund": "8 von 11 Einsätzen in der Startelf · Ø 66 min",
+     "grund": "9 von 10 Einsätzen in der Startelf · Ø 87 min · 1 Spiel ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
+     "prozent": 24
+    },
+    {
+     "name": "Deniz Undav",
+     "nr": "26",
+     "ampel": "gruen",
+     "grund": "9 von 11 Einsätzen in der Startelf · Ø 72 min",
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 43
+     "prozent": 23
     },
     {
-     "name": "Atakan Karazor",
-     "nr": "16",
+     "name": "Josha Vagnoman",
+     "nr": "4",
      "ampel": "gruen",
-     "grund": "5 von 6 Einsätzen in der Startelf · Ø 68 min · 5 Spiele ohne Einsatz",
+     "grund": "6 von 7 Einsätzen in der Startelf · Ø 81 min · 4 Spiele ohne Einsatz",
      "news": "",
-     "reihe": "mf",
-     "pos": "Defensives Mittelfeld",
-     "prozent": 35
+     "reihe": "abw",
+     "pos": "Rechter Verteidiger",
+     "prozent": 22
     },
     {
      "name": "Fabian Bredlow",
@@ -1208,26 +1228,6 @@
      "reihe": "tw",
      "pos": "Torwart",
      "prozent": 19
-    },
-    {
-     "name": "Nikolas Nartey",
-     "nr": "28",
-     "ampel": "gruen",
-     "grund": "1 von 5 Einsätzen in der Startelf · Ø 29 min · 6 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "mf",
-     "pos": "Zentrales Mittelfeld",
-     "prozent": 19
-    },
-    {
-     "name": "Ameen Al-Dakhil",
-     "nr": "2",
-     "ampel": "gruen",
-     "grund": "0 von 1 Einsätzen in der Startelf · Ø 10 min · 10 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 15
     },
     {
      "name": "Dzenan Pejcinovic",
@@ -3019,10 +3019,7 @@
   "FC Schalke 04": {
    "logo": "logos/schalke.png",
    "formation": "",
-   "quellen": [
-    "ligainsider",
-    "rotowire"
-   ],
+   "quellen": [],
    "formation_quelle": "",
    "elf": {
     "tw": [
@@ -3034,7 +3031,7 @@
       "news": "",
       "reihe": "tw",
       "pos": "Torwart",
-      "prozent": 97
+      "prozent": 95
      }
     ],
     "abw": [
@@ -3046,7 +3043,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 97
+      "prozent": 95
      },
      {
       "name": "Hasan Kurucay",
@@ -3056,7 +3053,17 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 97
+      "prozent": 95
+     },
+     {
+      "name": "Adrian Gantenbein",
+      "nr": "17",
+      "ampel": "gruen",
+      "grund": "2 von 2 Einsätzen in der Startelf · Ø 71 min · 9 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Rechter Verteidiger",
+      "prozent": 67
      },
      {
       "name": "Robin Gosens",
@@ -3066,40 +3073,20 @@
       "news": "",
       "reihe": "abw",
       "pos": "Linker Verteidiger",
-      "prozent": 91
+      "prozent": 66
      },
      {
-      "name": "Mertcan Ayhan",
-      "nr": "43",
-      "ampel": "gruen",
-      "grund": "2 von 6 Einsätzen in der Startelf · Ø 45 min · 5 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Innenverteidiger",
-      "prozent": 81
-     },
-     {
-      "name": "Vitalie Becker",
-      "nr": "33",
+      "name": "Timo Becker",
+      "nr": "5",
       "ampel": "gelb",
       "grund": "Fußverletzung, erstmals wieder im Mannschaftstraining",
       "news": "artikel/schalke-becker-trainiert-wieder-mit-ebimbe-fehlt-im-derby-8b1732582f.html",
       "reihe": "abw",
-      "pos": "Linker Verteidiger",
-      "prozent": 60
+      "pos": "Innenverteidiger",
+      "prozent": 43
      }
     ],
     "mf": [
-     {
-      "name": "Kenan Karaman",
-      "nr": "19",
-      "ampel": "gruen",
-      "grund": "8 von 9 Einsätzen in der Startelf · Ø 81 min · 2 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Offensives Mittelfeld",
-      "prozent": 97
-     },
      {
       "name": "Soufiane El-Faouzi",
       "nr": "23",
@@ -3108,7 +3095,17 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 97
+      "prozent": 95
+     },
+     {
+      "name": "Kenan Karaman",
+      "nr": "19",
+      "ampel": "gruen",
+      "grund": "8 von 9 Einsätzen in der Startelf · Ø 81 min · 2 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Offensives Mittelfeld",
+      "prozent": 91
      },
      {
       "name": "Adil Aouchiche",
@@ -3118,7 +3115,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
-      "prozent": 96
+      "prozent": 84
      },
      {
       "name": "Dejan Ljubicic",
@@ -3128,42 +3125,32 @@
       "news": "",
       "reihe": "mf",
       "pos": "Defensives Mittelfeld",
-      "prozent": 94
+      "prozent": 78
      }
     ],
     "st": [
      {
-      "name": "Moussa Sylla",
-      "nr": "9",
+      "name": "Junior Adamu",
+      "nr": "20",
       "ampel": "gruen",
-      "grund": "3 von 6 Einsätzen in der Startelf · Ø 59 min · 5 Spiele ohne Einsatz",
+      "grund": "7 von 9 Einsätzen in der Startelf · Ø 64 min · 2 Spiele ohne Einsatz",
       "news": "",
       "reihe": "st",
       "pos": "Mittelstürmer",
-      "prozent": 84
+      "prozent": 68
      }
     ]
    },
    "bank": [
     {
-     "name": "Junior Adamu",
-     "nr": "20",
+     "name": "Moussa Sylla",
+     "nr": "9",
      "ampel": "gruen",
-     "grund": "7 von 9 Einsätzen in der Startelf · Ø 64 min · 2 Spiele ohne Einsatz",
+     "grund": "3 von 6 Einsätzen in der Startelf · Ø 59 min · 5 Spiele ohne Einsatz",
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 19
-    },
-    {
-     "name": "Adrian Gantenbein",
-     "nr": "17",
-     "ampel": "gruen",
-     "grund": "2 von 2 Einsätzen in der Startelf · Ø 71 min · 9 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Rechter Verteidiger",
-     "prozent": 19
+     "prozent": 36
     },
     {
      "name": "Hee-chan Hwang",
@@ -3173,20 +3160,30 @@
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 10
+     "prozent": 32
+    },
+    {
+     "name": "Edin Dzeko",
+     "nr": "10",
+     "ampel": "gruen",
+     "grund": "3 von 9 Einsätzen in der Startelf · Ø 36 min · 2 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "st",
+     "pos": "Mittelstürmer",
+     "prozent": 26
+    },
+    {
+     "name": "Mertcan Ayhan",
+     "nr": "43",
+     "ampel": "gruen",
+     "grund": "2 von 6 Einsätzen in der Startelf · Ø 45 min · 5 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 26
     }
    ],
    "fraglich": [
-    {
-     "name": "Timo Becker",
-     "nr": "5",
-     "ampel": "gelb",
-     "grund": "Fußverletzung, erstmals wieder im Mannschaftstraining",
-     "news": "artikel/schalke-becker-trainiert-wieder-mit-ebimbe-fehlt-im-derby-8b1732582f.html",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 13
-    },
     {
      "name": "Satoshi Tanaka",
      "nr": "13",
@@ -3195,7 +3192,17 @@
      "news": "artikel/schalke-tanaka-fehlt-vor-dem-derby-gegen-dortmund-erkrankt-b59a6bbc1f.html",
      "reihe": "mf",
      "pos": "Defensives Mittelfeld",
-     "prozent": 11
+     "prozent": 37
+    },
+    {
+     "name": "Vitalie Becker",
+     "nr": "33",
+     "ampel": "gelb",
+     "grund": "Fußverletzung, erstmals wieder im Mannschaftstraining",
+     "news": "artikel/schalke-becker-trainiert-wieder-mit-ebimbe-fehlt-im-derby-8b1732582f.html",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
+     "prozent": 20
     }
    ],
    "ausfall": [
@@ -3353,14 +3360,14 @@
       "prozent": 97
      },
      {
-      "name": "Jan Gyamerah",
-      "nr": "30",
+      "name": "Luca Sirch",
+      "nr": "26",
       "ampel": "gruen",
-      "grund": "8 von 8 Einsätzen in der Startelf · Ø 67 min · 3 Spiele ohne Einsatz",
+      "grund": "3 von 10 Einsätzen in der Startelf · Ø 49 min · 1 Spiel ohne Einsatz",
       "news": "",
       "reihe": "abw",
-      "pos": "Rechter Verteidiger",
-      "prozent": 83
+      "pos": "Innenverteidiger",
+      "prozent": 85
      }
     ],
     "mf": [
@@ -3407,16 +3414,6 @@
       "prozent": 97
      },
      {
-      "name": "David Mokwa",
-      "nr": "42",
-      "ampel": "gruen",
-      "grund": "10 von 11 Einsätzen in der Startelf · Ø 77 min",
-      "news": "",
-      "reihe": "st",
-      "pos": "Mittelstürmer",
-      "prozent": 96
-     },
-     {
       "name": "Tom Zimmerschied",
       "nr": "29",
       "ampel": "gruen",
@@ -3424,11 +3421,41 @@
       "news": "",
       "reihe": "st",
       "pos": "Linksaußen",
-      "prozent": 65
+      "prozent": 81
+     },
+     {
+      "name": "Noel Futkeu",
+      "nr": "9",
+      "ampel": "gruen",
+      "grund": "1 von 8 Einsätzen in der Startelf · Ø 27 min · 3 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "st",
+      "pos": "Mittelstürmer",
+      "prozent": 77
      }
     ]
    },
    "bank": [
+    {
+     "name": "Jan Gyamerah",
+     "nr": "30",
+     "ampel": "gruen",
+     "grund": "8 von 8 Einsätzen in der Startelf · Ø 67 min · 3 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Rechter Verteidiger",
+     "prozent": 26
+    },
+    {
+     "name": "David Mokwa",
+     "nr": "42",
+     "ampel": "gruen",
+     "grund": "10 von 11 Einsätzen in der Startelf · Ø 77 min",
+     "news": "",
+     "reihe": "st",
+     "pos": "Mittelstürmer",
+     "prozent": 23
+    },
     {
      "name": "Maurice Krattenmacher",
      "nr": "7",
@@ -3437,17 +3464,7 @@
      "news": "",
      "reihe": "st",
      "pos": "Linksaußen",
-     "prozent": 25
-    },
-    {
-     "name": "Luca Sirch",
-     "nr": "26",
-     "ampel": "gruen",
-     "grund": "3 von 10 Einsätzen in der Startelf · Ø 49 min · 1 Spiel ohne Einsatz",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 25
+     "prozent": 13
     }
    ],
    "fraglich": [],
