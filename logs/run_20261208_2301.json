@@ -1,0 +1,67 @@
+{
+  "ts": "20261208_2301",
+  "ingested": 152,
+  "s2_pre_filter": 25,
+  "s3_relevance": 22,
+  "s4_dedup_early": 0,
+  "gesammelt": 102,
+  "geschichten_neu": 89,
+  "s5_archiv_doppelt": 2,
+  "s5_zusammengefuehrt": 1,
+  "s6_aussortiert": 59,
+  "s7_geschrieben": 8,
+  "s7_verworfen": 20,
+  "s5_fulltext_fail": 22,
+  "s8_qa_rejected": 3,
+  "published": 3,
+  "s5_ohne_bezug": 1,
+  "kosten": {
+    "lauf_usd": 0.0,
+    "lauf_budget_usd": 0.0695,
+    "heute_usd": 0.0,
+    "monat_usd": 0.0,
+    "monatsbudget_usd": 23.0,
+    "aufrufe": {
+      "konferenz (abo)": {
+        "anzahl": 2,
+        "usd": 0.0
+      },
+      "dublette (abo)": {
+        "anzahl": 53,
+        "usd": 0.0
+      },
+      "schreiben (abo)": {
+        "anzahl": 8,
+        "usd": 0.0
+      }
+    },
+    "guthaben_leer": false,
+    "abo": true,
+    "abo_tokens": {
+      "konferenz": {
+        "aufrufe": 2,
+        "ein": 3191,
+        "cache_schreiben": 8814,
+        "cache_lesen": 0,
+        "aus": 23275,
+        "api_wert_usd": 0.1372
+      },
+      "dublette": {
+        "aufrufe": 53,
+        "ein": 106,
+        "cache_schreiben": 78099,
+        "cache_lesen": 0,
+        "aus": 2905,
+        "api_wert_usd": 0.3413
+      },
+      "schreiben": {
+        "aufrufe": 8,
+        "ein": 16,
+        "cache_schreiben": 45740,
+        "cache_lesen": 9534,
+        "aus": 10522,
+        "api_wert_usd": 0.2892
+      }
+    }
+  }
+}

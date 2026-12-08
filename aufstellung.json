@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:02:11.433971+00:00",
+ "updated": "2026-12-08T22:02:06.434061+00:00",
  "spieltag": 13,
  "partien": [
   {
@@ -1415,12 +1415,12 @@
   },
   "Eintracht Frankfurt": {
    "logo": "logos/frankfurt.png",
-   "formation": "4-2-2-2",
+   "formation": "",
    "quellen": [
     "ligainsider",
     "rotowire"
    ],
-   "formation_quelle": "artikel/frankfurt-ohne-doan-amaimouni-startet-gegen-den-bvb-6248b7e54c.html",
+   "formation_quelle": "",
    "elf": {
     "tw": [
      {
@@ -1784,8 +1784,8 @@
      "name": "Kacper Potulski",
      "nr": "48",
      "ampel": "rot",
-     "grund": "schwere Muskelverletzung im Oberschenkel",
-     "news": "artikel/mainz-muss-lange-auf-abwehrspieler-kacper-potulski-verzichten-5acf11821a.html",
+     "grund": "Schwere Muskelverletzung im rechten Oberschenkel - fällt lange aus",
+     "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
      "prozent": 0
@@ -2121,40 +2121,50 @@
       "prozent": 94
      },
      {
-      "name": "Yannik Keitel",
-      "nr": "14",
-      "ampel": "gruen",
-      "grund": "5 von 8 Einsätzen in der Startelf · Ø 67 min · 4 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Defensives Mittelfeld",
-      "prozent": 84
-     },
-     {
       "name": "Alexis Claude-Maurice",
       "nr": "20",
-      "ampel": "gruen",
-      "grund": "3 von 8 Einsätzen in der Startelf · Ø 49 min · 4 Spiele ohne Einsatz",
+      "ampel": "gelb",
+      "grund": "Muskuläre Probleme - fehlt im Teamtraining",
       "news": "",
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
-      "prozent": 83
+      "prozent": 60
+     },
+     {
+      "name": "Yannik Keitel",
+      "nr": "14",
+      "ampel": "gelb",
+      "grund": "Krank - fehlt im Teamtraining",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Defensives Mittelfeld",
+      "prozent": 60
      }
     ],
     "st": [
      {
       "name": "Michael Gregoritsch",
       "nr": "11",
-      "ampel": "gruen",
-      "grund": "8 von 11 Einsätzen in der Startelf · Ø 64 min · 1 Spiel ohne Einsatz",
+      "ampel": "gelb",
+      "grund": "Nackenprobleme - fehlt im Teamtraining",
       "news": "",
       "reihe": "st",
       "pos": "Mittelstürmer",
-      "prozent": 65
+      "prozent": 57
      }
     ]
    },
    "bank": [
+    {
+     "name": "Arijon Ibrahimovic",
+     "nr": "21",
+     "ampel": "gruen",
+     "grund": "7 von 9 Einsätzen in der Startelf · Ø 62 min · 3 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Offensives Mittelfeld",
+     "prozent": 35
+    },
     {
      "name": "Rodrigo Ribeiro",
      "nr": "9",
@@ -2176,40 +2186,49 @@
      "prozent": 26
     },
     {
-     "name": "Arijon Ibrahimovic",
-     "nr": "21",
+     "name": "Noahkai Banks",
+     "nr": "40",
      "ampel": "gruen",
-     "grund": "7 von 9 Einsätzen in der Startelf · Ø 62 min · 3 Spiele ohne Einsatz",
+     "grund": "4 von 4 Einsätzen in der Startelf · Ø 96 min · 8 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 24
+    },
+    {
+     "name": "Jeffrey Gouweleeuw",
+     "nr": "6",
+     "ampel": "gruen",
+     "grund": "2 von 8 Einsätzen in der Startelf · Ø 47 min · 4 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 20
+    },
+    {
+     "name": "Tim Schnitzer",
+     "nr": "37",
+     "ampel": "gruen",
+     "grund": "1 von 4 Einsätzen in der Startelf · Ø 45 min · 8 Spiele ohne Einsatz",
      "news": "",
      "reihe": "mf",
-     "pos": "Offensives Mittelfeld",
-     "prozent": 22
+     "pos": "Defensives Mittelfeld",
+     "prozent": 17
     }
    ],
    "fraglich": [
     {
-     "name": "Noahkai Banks",
-     "nr": "40",
-     "ampel": "gelb",
-     "grund": "Infekt",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 13
-    }
-   ],
-   "ausfall": [
-    {
      "name": "Chrislain Matsima",
      "nr": "5",
-     "ampel": "rot",
-     "grund": "Nach kleinem Muskelfaserriss - trainiert individuell",
+     "ampel": "gelb",
+     "grund": "Nach kleinem Muskelfaserriss - absolviert große Teile des Teamtrainings",
      "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
-     "prozent": 0
+     "prozent": 14
     }
-   ]
+   ],
+   "ausfall": []
   },
   "TSG Hoffenheim": {
    "logo": "logos/hoffenheim.png",
@@ -3358,14 +3377,14 @@
       "prozent": 81
      },
      {
-      "name": "Warmed Omari",
-      "nr": "17",
+      "name": "Nicolás Capaldo",
+      "nr": "24",
       "ampel": "gelb",
-      "grund": "Verletzung im Training, Diagnose offen",
-      "news": "artikel/hsv-bangt-um-omari-abtransport-per-golfcart-im-training-a01e65ff99.html",
+      "grund": "zuletzt privat in Argentinien",
+      "news": "artikel/hsv-vor-union-vuskovic-fit-polzin-angeschlagen-9e602f02b1.html",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 60
+      "prozent": 52
      }
     ],
     "mf": [
@@ -3467,14 +3486,14 @@
    ],
    "fraglich": [
     {
-     "name": "Nicolás Capaldo",
-     "nr": "24",
+     "name": "Warmed Omari",
+     "nr": "17",
      "ampel": "gelb",
-     "grund": "zuletzt privat in Argentinien",
-     "news": "artikel/hsv-vor-union-vuskovic-fit-polzin-angeschlagen-9e602f02b1.html",
+     "grund": "Verletzung im Training, Diagnose offen",
+     "news": "artikel/hsv-bangt-um-omari-abtransport-per-golfcart-im-training-a01e65ff99.html",
      "reihe": "abw",
      "pos": "Innenverteidiger",
-     "prozent": 52
+     "prozent": 47
     },
     {
      "name": "Jordan Torunarigha",
@@ -3915,8 +3934,8 @@
       "name": "Franck Honorat",
       "nr": "9",
       "ampel": "gelb",
-      "grund": "Kopfschmerzen nach Balltreffer im Gesicht - fehlt im Teamtraining",
-      "news": "",
+      "grund": "Kopfschmerzen nach Ball ins Gesicht",
+      "news": "artikel/gladbach-leszczynski-und-hack-zurueck-honorat-fehlt-im-training-71851a6c03.html",
       "reihe": "st",
       "pos": "Rechtsaußen",
       "prozent": 60
@@ -3933,16 +3952,6 @@
      "reihe": "st",
      "pos": "Linksaußen",
      "prozent": 33
-    },
-    {
-     "name": "Robin Hack",
-     "nr": "25",
-     "ampel": "gruen",
-     "grund": "6 von 10 Einsätzen in der Startelf · Ø 49 min · 2 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "st",
-     "pos": "Linksaußen",
-     "prozent": 26
     },
     {
      "name": "Moritz Nicolas",
@@ -3985,14 +3994,25 @@
      "prozent": 11
     }
    ],
-   "fraglich": [],
+   "fraglich": [
+    {
+     "name": "Robin Hack",
+     "nr": "25",
+     "ampel": "gelb",
+     "grund": "Muskelprobleme, Kader bei Beschwerdefreiheit möglich",
+     "news": "artikel/gladbach-leszczynski-und-hack-zurueck-honorat-fehlt-im-training-71851a6c03.html",
+     "reihe": "st",
+     "pos": "Linksaußen",
+     "prozent": 21
+    }
+   ],
    "ausfall": [
     {
      "name": "Lukas Ullrich",
      "nr": "26",
      "ampel": "rot",
-     "grund": "Nach Schlüsselbeinbruch - trainiert individuell",
-     "news": "",
+     "grund": "Schlüsselbeinbruch, Aufbautraining",
+     "news": "artikel/gladbach-leszczynski-und-hack-zurueck-honorat-fehlt-im-training-71851a6c03.html",
      "reihe": "abw",
      "pos": "Linker Verteidiger",
      "prozent": 0
@@ -4011,8 +4031,8 @@
      "name": "Daiki Hashioka",
      "nr": "14",
      "ampel": "rot",
-     "grund": "Muskuläre Probleme - fehlt noch mindestens 2 Wochen",
-     "news": "",
+     "grund": "Muskelbeschwerden",
+     "news": "artikel/gladbach-leszczynski-und-hack-zurueck-honorat-fehlt-im-training-71851a6c03.html",
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
      "prozent": 0
@@ -4021,8 +4041,8 @@
      "name": "Jan Leszczynski",
      "nr": "5",
      "ampel": "rot",
-     "grund": "Nach Kniestauchung - im Teamtraining, aber verpasst SGE (H)",
-     "news": "",
+     "grund": "Noch nicht bereit für Frankfurt",
+     "news": "artikel/gladbach-leszczynski-und-hack-zurueck-honorat-fehlt-im-training-71851a6c03.html",
      "reihe": "abw",
      "pos": "Innenverteidiger",
      "prozent": 0
