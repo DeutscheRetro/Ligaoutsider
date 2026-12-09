@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:01:39.028299+00:00",
+  "updated": "2026-12-09T15:31:58.854190+00:00",
   "teuerste": [
     {
       "name": "Olise",
@@ -280,18 +280,6 @@
       "eff": 4.8
     },
     {
-      "name": "Kane",
-      "klub": "FC Bayern München",
-      "logo": "logos/bayern.png",
-      "pos": "Sturm",
-      "mw": 15130000,
-      "spiele": 10,
-      "tore": 4,
-      "pts": 79,
-      "ap": 7.9,
-      "eff": 5.2
-    },
-    {
       "name": "Kimmich",
       "klub": "FC Bayern München",
       "logo": "logos/bayern.png",
@@ -302,6 +290,18 @@
       "pts": 79,
       "ap": 7.9,
       "eff": 4.5
+    },
+    {
+      "name": "Kane",
+      "klub": "FC Bayern München",
+      "logo": "logos/bayern.png",
+      "pos": "Sturm",
+      "mw": 15130000,
+      "spiele": 10,
+      "tore": 4,
+      "pts": 79,
+      "ap": 7.9,
+      "eff": 5.2
     },
     {
       "name": "Aleix García",
@@ -628,22 +628,22 @@
       "ap": 5.25
     },
     {
-      "name": "Atubolu",
-      "klub": "Eintracht Frankfurt",
-      "logo": "logos/frankfurt.png",
+      "name": "Dahmen",
+      "klub": "FC Augsburg",
+      "logo": "logos/augsburg.png",
       "pos": "Torwart",
-      "mw": 2780000,
+      "mw": 2450000,
       "spiele": 12,
       "tore": 0,
       "pts": 61,
       "ap": 5.08
     },
     {
-      "name": "Dahmen",
-      "klub": "FC Augsburg",
-      "logo": "logos/augsburg.png",
+      "name": "Atubolu",
+      "klub": "Eintracht Frankfurt",
+      "logo": "logos/frankfurt.png",
       "pos": "Torwart",
-      "mw": 2450000,
+      "mw": 2780000,
       "spiele": 12,
       "tore": 0,
       "pts": 61,
@@ -707,17 +707,6 @@
       "ap": 6.33
     },
     {
-      "name": "N. Schlotterbeck",
-      "klub": "Borussia Dortmund",
-      "logo": "logos/dortmund.png",
-      "pos": "Abwehr",
-      "mw": 14200000,
-      "spiele": 10,
-      "tore": 1,
-      "pts": 60,
-      "ap": 6.0
-    },
-    {
       "name": "Ginter",
       "klub": "Sport-Club Freiburg",
       "logo": "logos/freiburg.png",
@@ -726,6 +715,17 @@
       "spiele": 12,
       "tore": 0,
       "pts": 72,
+      "ap": 6.0
+    },
+    {
+      "name": "N. Schlotterbeck",
+      "klub": "Borussia Dortmund",
+      "logo": "logos/dortmund.png",
+      "pos": "Abwehr",
+      "mw": 14200000,
+      "spiele": 10,
+      "tore": 1,
+      "pts": 60,
       "ap": 6.0
     },
     {
@@ -1298,12 +1298,12 @@
       "mw": 22150000
     },
     {
-      "name": "Pejčinović",
+      "name": "Undav",
       "klub": "VfB Stuttgart",
       "logo": "logos/stuttgart.png",
       "pos": "Sturm",
-      "pts": 29,
-      "mw": 4080000
+      "pts": 49,
+      "mw": 14160000
     },
     {
       "name": "Amiri",
@@ -1314,36 +1314,20 @@
       "mw": 9640000
     },
     {
+      "name": "Pejčinović",
+      "klub": "VfB Stuttgart",
+      "logo": "logos/stuttgart.png",
+      "pos": "Sturm",
+      "pts": 29,
+      "mw": 4080000
+    },
+    {
       "name": "Guirassy",
       "klub": "Borussia Dortmund",
       "logo": "logos/dortmund.png",
       "pos": "Sturm",
       "pts": 63,
       "mw": 18290000
-    },
-    {
-      "name": "Undav",
-      "klub": "VfB Stuttgart",
-      "logo": "logos/stuttgart.png",
-      "pos": "Sturm",
-      "pts": 49,
-      "mw": 14160000
-    },
-    {
-      "name": "Kade",
-      "klub": "FC Augsburg",
-      "logo": "logos/augsburg.png",
-      "pos": "Mittelfeld",
-      "pts": 38,
-      "mw": 5950000
-    },
-    {
-      "name": "Fernández",
-      "klub": "Bayer 04 Leverkusen",
-      "logo": "logos/leverkusen.png",
-      "pos": "Mittelfeld",
-      "pts": 65,
-      "mw": 9610000
     },
     {
       "name": "F. Nmecha",
@@ -1354,6 +1338,22 @@
       "mw": 17320000
     },
     {
+      "name": "Fernández",
+      "klub": "Bayer 04 Leverkusen",
+      "logo": "logos/leverkusen.png",
+      "pos": "Mittelfeld",
+      "pts": 65,
+      "mw": 9610000
+    },
+    {
+      "name": "Kade",
+      "klub": "FC Augsburg",
+      "logo": "logos/augsburg.png",
+      "pos": "Mittelfeld",
+      "pts": 38,
+      "mw": 5950000
+    },
+    {
       "name": "Pieper",
       "klub": "SV Werder Bremen",
       "logo": "logos/werder.png",
@@ -1362,22 +1362,38 @@
       "mw": 5420000
     },
     {
-      "name": "Gnabry",
-      "klub": "FC Bayern München",
-      "logo": "logos/bayern.png",
-      "pos": "Sturm",
-      "pts": 21,
-      "mw": 11040000
+      "name": "Baumgartner",
+      "klub": "RB Leipzig",
+      "logo": "logos/leipzig.png",
+      "pos": "Mittelfeld",
+      "pts": 38,
+      "mw": 15540000
     }
   ],
   "aufsteigend": [
     {
-      "name": "da Costa",
-      "klub": "1. FSV Mainz 05",
-      "logo": "logos/mainz.png",
-      "pos": "Abwehr",
-      "pts": 34,
-      "mw": 2120000
+      "name": "Prömel",
+      "klub": "VfB Stuttgart",
+      "logo": "logos/stuttgart.png",
+      "pos": "Mittelfeld",
+      "pts": 49,
+      "mw": 5560000
+    },
+    {
+      "name": "Moreira",
+      "klub": "Bayer 04 Leverkusen",
+      "logo": "logos/leverkusen.png",
+      "pos": "Sturm",
+      "pts": 40,
+      "mw": 8280000
+    },
+    {
+      "name": "Castañeda",
+      "klub": "SC Paderborn",
+      "logo": "logos/paderborn.png",
+      "pos": "Mittelfeld",
+      "pts": 61,
+      "mw": 5760000
     },
     {
       "name": "Machida",
@@ -1396,20 +1412,12 @@
       "mw": 3270000
     },
     {
-      "name": "Köhn",
-      "klub": "1. FC Union Berlin",
-      "logo": "logos/union.png",
-      "pos": "Abwehr",
-      "pts": 22,
-      "mw": 1530000
-    },
-    {
-      "name": "Ilić",
-      "klub": "1. FC Union Berlin",
-      "logo": "logos/union.png",
+      "name": "Nusa",
+      "klub": "RB Leipzig",
+      "logo": "logos/leipzig.png",
       "pos": "Sturm",
-      "pts": 13,
-      "mw": 4070000
+      "pts": 87,
+      "mw": 19030000
     },
     {
       "name": "Prass",
@@ -1442,14 +1450,6 @@
       "pos": "Abwehr",
       "pts": 46,
       "mw": 4640000
-    },
-    {
-      "name": "Honorat",
-      "klub": "Borussia M'gladbach",
-      "logo": "logos/gladbach.png",
-      "pos": "Sturm",
-      "pts": 41,
-      "mw": 6990000
     }
   ],
   "rekorde": [
