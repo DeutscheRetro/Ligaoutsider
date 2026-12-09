@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:02:06.434061+00:00",
+ "updated": "2026-12-09T00:02:18.848248+00:00",
  "spieltag": 13,
  "partien": [
   {
@@ -107,17 +107,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Rechter Verteidiger",
-      "prozent": 92
-     },
-     {
-      "name": "Nathaniel Brown",
-      "nr": "11",
-      "ampel": "gruen",
-      "grund": "8 von 12 Einsätzen in der Startelf · Ø 62 min",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Linker Verteidiger",
-      "prozent": 59
+      "prozent": 76
      },
      {
       "name": "Sacha Boey",
@@ -127,7 +117,17 @@
       "news": "",
       "reihe": "abw",
       "pos": "Rechter Verteidiger",
-      "prozent": 40
+      "prozent": 53
+     },
+     {
+      "name": "Nathaniel Brown",
+      "nr": "11",
+      "ampel": "gruen",
+      "grund": "8 von 12 Einsätzen in der Startelf · Ø 62 min",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Linker Verteidiger",
+      "prozent": 43
      }
     ],
     "mf": [
@@ -253,8 +253,8 @@
      "name": "Konrad Laimer",
      "nr": "27",
      "ampel": "rot",
-     "grund": "verletzt",
-     "news": "artikel/bayern-ohne-upamecano-gegen-paderborn-5d7307246e.html",
+     "grund": "Sehnenluxation am Sprunggelenk, drei bis vier Monate",
+     "news": "artikel/bayern-laimer-fehlt-drei-bis-vier-monate-426f9c2bfb.html",
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
      "prozent": 0
@@ -830,20 +830,10 @@
       "news": "",
       "reihe": "abw",
       "pos": "Rechter Verteidiger",
-      "prozent": 63
+      "prozent": 73
      }
     ],
     "mf": [
-     {
-      "name": "Ezechiel Banzuzi",
-      "nr": "6",
-      "ampel": "gruen",
-      "grund": "11 von 11 Einsätzen in der Startelf · Ø 78 min · 1 Spiel ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Zentrales Mittelfeld",
-      "prozent": 96
-     },
      {
       "name": "Neil El Aynaoui",
       "nr": "21",
@@ -865,14 +855,24 @@
       "prozent": 93
      },
      {
-      "name": "Christoph Baumgartner",
-      "nr": "14",
+      "name": "Rocco Reitz",
+      "nr": "20",
       "ampel": "gruen",
-      "grund": "1 von 6 Einsätzen in der Startelf · Ø 33 min · 6 Spiele ohne Einsatz",
+      "grund": "5 von 8 Einsätzen in der Startelf · Ø 55 min · 4 Spiele ohne Einsatz",
       "news": "",
       "reihe": "mf",
-      "pos": "Offensives Mittelfeld",
-      "prozent": 54
+      "pos": "Zentrales Mittelfeld",
+      "prozent": 72
+     },
+     {
+      "name": "Ezechiel Banzuzi",
+      "nr": "6",
+      "ampel": "gruen",
+      "grund": "11 von 11 Einsätzen in der Startelf · Ø 78 min · 1 Spiel ohne Einsatz",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Zentrales Mittelfeld",
+      "prozent": 62
      }
     ],
     "st": [
@@ -900,6 +900,16 @@
    },
    "bank": [
     {
+     "name": "Christoph Baumgartner",
+     "nr": "14",
+     "ampel": "gruen",
+     "grund": "1 von 6 Einsätzen in der Startelf · Ø 33 min · 6 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Offensives Mittelfeld",
+     "prozent": 42
+    },
+    {
      "name": "Christopher Nkunku",
      "nr": "28",
      "ampel": "gruen",
@@ -907,7 +917,7 @@
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 39
+     "prozent": 29
     },
     {
      "name": "Benjamin Henrichs",
@@ -917,17 +927,17 @@
      "news": "",
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
-     "prozent": 34
+     "prozent": 24
     },
     {
-     "name": "Rocco Reitz",
-     "nr": "20",
+     "name": "Tidiam Gomis",
+     "nr": "27",
      "ampel": "gruen",
-     "grund": "5 von 8 Einsätzen in der Startelf · Ø 55 min · 4 Spiele ohne Einsatz",
+     "grund": "5 von 12 Einsätzen in der Startelf · Ø 51 min",
      "news": "",
-     "reihe": "mf",
-     "pos": "Zentrales Mittelfeld",
-     "prozent": 28
+     "reihe": "st",
+     "pos": "Linksaußen",
+     "prozent": 24
     },
     {
      "name": "Ørjan Nyland",
@@ -938,16 +948,6 @@
      "reihe": "tw",
      "pos": "Torwart",
      "prozent": 17
-    },
-    {
-     "name": "Tidiam Gomis",
-     "nr": "27",
-     "ampel": "gruen",
-     "grund": "5 von 12 Einsätzen in der Startelf · Ø 51 min",
-     "news": "",
-     "reihe": "st",
-     "pos": "Linksaußen",
-     "prozent": 11
     },
     {
      "name": "Lukas Klostermann",
@@ -1738,6 +1738,16 @@
      "prozent": 36
     },
     {
+     "name": "Jae-sung Lee",
+     "nr": "7",
+     "ampel": "gruen",
+     "grund": "7 von 10 Einsätzen in der Startelf · Ø 55 min · 2 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Offensives Mittelfeld",
+     "prozent": 31
+    },
+    {
      "name": "Silvan Widmer",
      "nr": "30",
      "ampel": "gruen",
@@ -1748,6 +1758,16 @@
      "prozent": 23
     },
     {
+     "name": "Paul Nebel",
+     "nr": "8",
+     "ampel": "gruen",
+     "grund": "2 von 6 Einsätzen in der Startelf · Ø 32 min · 6 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Offensives Mittelfeld",
+     "prozent": 22
+    },
+    {
      "name": "Alexander Schwolow",
      "nr": "1",
      "ampel": "gruen",
@@ -1756,16 +1776,6 @@
      "reihe": "tw",
      "pos": "Torwart",
      "prozent": 20
-    },
-    {
-     "name": "Jae-sung Lee",
-     "nr": "7",
-     "ampel": "gruen",
-     "grund": "7 von 10 Einsätzen in der Startelf · Ø 55 min · 2 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "mf",
-     "pos": "Offensives Mittelfeld",
-     "prozent": 18
     },
     {
      "name": "Stefan Bell",
@@ -3879,16 +3889,6 @@
       "prozent": 97
      },
      {
-      "name": "Philipp Sander",
-      "nr": "16",
-      "ampel": "gruen",
-      "grund": "12 von 12 Einsätzen in der Startelf · Ø 97 min",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Defensives Mittelfeld",
-      "prozent": 97
-     },
-     {
       "name": "Zento Uno",
       "nr": "47",
       "ampel": "gruen",
@@ -3907,6 +3907,16 @@
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
       "prozent": 92
+     },
+     {
+      "name": "Philipp Sander",
+      "nr": "16",
+      "ampel": "gruen",
+      "grund": "12 von 12 Einsätzen in der Startelf · Ø 97 min",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Defensives Mittelfeld",
+      "prozent": 83
      },
      {
       "name": "Jens Castrop",
@@ -3964,6 +3974,16 @@
      "prozent": 26
     },
     {
+     "name": "Ko Itakura",
+     "nr": "6",
+     "ampel": "gruen",
+     "grund": "5 von 7 Einsätzen in der Startelf · Ø 65 min · 5 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 24
+    },
+    {
      "name": "Nicolas Kühn",
      "nr": "19",
      "ampel": "gruen",
@@ -3972,16 +3992,6 @@
      "reihe": "st",
      "pos": "Rechtsaußen",
      "prozent": 15
-    },
-    {
-     "name": "Ko Itakura",
-     "nr": "6",
-     "ampel": "gruen",
-     "grund": "5 von 7 Einsätzen in der Startelf · Ø 65 min · 5 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 11
     },
     {
      "name": "Isac Lidberg",
@@ -4003,7 +4013,7 @@
      "news": "artikel/gladbach-leszczynski-und-hack-zurueck-honorat-fehlt-im-training-71851a6c03.html",
      "reihe": "st",
      "pos": "Linksaußen",
-     "prozent": 21
+     "prozent": 8
     }
    ],
    "ausfall": [
