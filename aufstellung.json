@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:32:37.459144+00:00",
+ "updated": "2026-12-10T14:02:04.005106+00:00",
  "spieltag": 13,
  "partien": [
   {
@@ -529,8 +529,8 @@
      "name": "Facundo Medina",
      "nr": "2",
      "ampel": "rot",
-     "grund": "Sechs Spiele Sperre nach Tätlichkeit",
-     "news": "artikel/gruda-fuer-ein-pokalspiel-gesperrt-medina-sechs-spiele-aus-ccfa47aa39.html",
+     "grund": "fehlt laut Kickbase",
+     "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
      "prozent": 0
@@ -632,6 +632,16 @@
       "prozent": 95
      },
      {
+      "name": "Joey Veerman",
+      "nr": "25",
+      "ampel": "gruen",
+      "grund": "7 von 11 Einsätzen in der Startelf · Ø 68 min · 1 Spiel ohne Einsatz",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Zentrales Mittelfeld",
+      "prozent": 89
+     },
+     {
       "name": "Felix Nmecha",
       "nr": "8",
       "ampel": "gruen",
@@ -640,16 +650,6 @@
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
       "prozent": 82
-     },
-     {
-      "name": "Joey Veerman",
-      "nr": "25",
-      "ampel": "gruen",
-      "grund": "7 von 11 Einsätzen in der Startelf · Ø 68 min · 1 Spiel ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Zentrales Mittelfeld",
-      "prozent": 73
      }
     ],
     "st": [
@@ -671,7 +671,7 @@
       "news": "",
       "reihe": "st",
       "pos": "Linksaußen",
-      "prozent": 94
+      "prozent": 78
      }
     ]
    },
@@ -687,26 +687,6 @@
      "prozent": 51
     },
     {
-     "name": "Gregor Kobel",
-     "nr": "1",
-     "ampel": "gruen",
-     "grund": "12 von 12 Einsätzen in der Startelf · Ø 97 min",
-     "news": "",
-     "reihe": "tw",
-     "pos": "Torwart",
-     "prozent": 26
-    },
-    {
-     "name": "Marcel Sabitzer",
-     "nr": "20",
-     "ampel": "gruen",
-     "grund": "Wadenprobleme überwunden",
-     "news": "artikel/bvb-bangt-vor-derby-um-ryerson-sabitzer-ist-zurueck-e43581abdc.html",
-     "reihe": "mf",
-     "pos": "Zentrales Mittelfeld",
-     "prozent": 21
-    },
-    {
      "name": "Carney Chukwuemeka",
      "nr": "17",
      "ampel": "gruen",
@@ -719,27 +699,47 @@
    ],
    "fraglich": [
     {
-     "name": "Daniel Svensson",
-     "nr": "24",
-     "ampel": "gelb",
-     "grund": "Schlag auf die Hüfte - verpasst CL-Spiel gegen Inter",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Linker Verteidiger",
-     "prozent": 27
-    },
-    {
      "name": "Waldemar Anton",
      "nr": "3",
      "ampel": "gelb",
-     "grund": "Gesundheitsbedingte Gründe - verpasst CL-Spiel gegen Inter",
-     "news": "",
+     "grund": "nicht im Mannschaftstraining, angeschlagen",
+     "news": "artikel/bvb-vor-augsburg-anton-svensson-sabitzer-und-dos-santos-fehlen-5c5ae15eee.html",
      "reihe": "abw",
      "pos": "Innenverteidiger",
      "prozent": 27
+    },
+    {
+     "name": "Daniel Svensson",
+     "nr": "24",
+     "ampel": "gelb",
+     "grund": "nicht im Mannschaftstraining, angeschlagen",
+     "news": "artikel/bvb-vor-augsburg-anton-svensson-sabitzer-und-dos-santos-fehlen-5c5ae15eee.html",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
+     "prozent": 15
+    },
+    {
+     "name": "Marcel Sabitzer",
+     "nr": "20",
+     "ampel": "gelb",
+     "grund": "nicht im Mannschaftstraining, angeschlagen",
+     "news": "artikel/bvb-vor-augsburg-anton-svensson-sabitzer-und-dos-santos-fehlen-5c5ae15eee.html",
+     "reihe": "mf",
+     "pos": "Zentrales Mittelfeld",
+     "prozent": 5
     }
    ],
    "ausfall": [
+    {
+     "name": "Gregor Kobel",
+     "nr": "1",
+     "ampel": "rot",
+     "grund": "Knie-OP, fehlt bis Jahresende",
+     "news": "artikel/bvb-vor-augsburg-anton-svensson-sabitzer-und-dos-santos-fehlen-5c5ae15eee.html",
+     "reihe": "tw",
+     "pos": "Torwart",
+     "prozent": 0
+    },
     {
      "name": "Konstantinos Karetsas",
      "nr": "19",
@@ -2833,16 +2833,6 @@
       "prozent": 85
      },
      {
-      "name": "Clemens Lippmann",
-      "nr": "29",
-      "ampel": "gruen",
-      "grund": "1 von 4 Einsätzen in der Startelf · Ø 34 min · 8 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Rechtes Mittelfeld",
-      "prozent": 77
-     },
-     {
       "name": "Raphael Obermair",
       "nr": "23",
       "ampel": "gelb",
@@ -2851,6 +2841,16 @@
       "reihe": "mf",
       "pos": "Linkes Mittelfeld",
       "prozent": 60
+     },
+     {
+      "name": "Clemens Lippmann",
+      "nr": "29",
+      "ampel": "gruen",
+      "grund": "1 von 4 Einsätzen in der Startelf · Ø 34 min · 8 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Rechtes Mittelfeld",
+      "prozent": 51
      }
     ],
     "st": [
@@ -2917,7 +2917,7 @@
      "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
-     "prozent": 28
+     "prozent": 38
     },
     {
      "name": "Gabriel Vidović",
@@ -3738,16 +3738,6 @@
    },
    "bank": [
     {
-     "name": "Hugo Bolin",
-     "nr": "38",
-     "ampel": "gruen",
-     "grund": "7 von 8 Einsätzen in der Startelf · Ø 76 min · 4 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "st",
-     "pos": "Linksaußen",
-     "prozent": 33
-    },
-    {
      "name": "Moritz Nicolas",
      "nr": "1",
      "ampel": "gruen",
@@ -3768,14 +3758,14 @@
      "prozent": 24
     },
     {
-     "name": "Nicolas Kühn",
-     "nr": "19",
+     "name": "Hugo Bolin",
+     "nr": "38",
      "ampel": "gruen",
-     "grund": "0 von 3 Einsätzen in der Startelf · Ø 17 min · 9 Spiele ohne Einsatz",
+     "grund": "7 von 8 Einsätzen in der Startelf · Ø 76 min · 4 Spiele ohne Einsatz",
      "news": "",
      "reihe": "st",
-     "pos": "Rechtsaußen",
-     "prozent": 15
+     "pos": "Linksaußen",
+     "prozent": 21
     },
     {
      "name": "Isac Lidberg",
