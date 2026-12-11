@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-11T20:02:00.701694+00:00",
+ "updated": "2026-12-11T22:02:05.912262+00:00",
  "spieltag": 13,
  "partien": [
-  {
-   "heim": "Hamburger SV",
-   "gast": "FC Schalke 04",
-   "anstoss": "2026-12-11T20:30:00",
-   "anstoss_text": "Fr 11.12. 20:30",
-   "spieltag": 13
-  },
   {
    "heim": "Borussia Dortmund",
    "gast": "FC Augsburg",
@@ -64,6 +57,20 @@
    "anstoss": "2026-12-13T19:30:00",
    "anstoss_text": "So 13.12. 19:30",
    "spieltag": 13
+  },
+  {
+   "heim": "SV Elversberg",
+   "gast": "Hamburger SV",
+   "anstoss": "2026-12-19T15:30:00",
+   "anstoss_text": "Sa 19.12. 15:30",
+   "spieltag": 14
+  },
+  {
+   "heim": "FC Schalke 04",
+   "gast": "Borussia Mönchengladbach",
+   "anstoss": "2026-12-20T19:30:00",
+   "anstoss_text": "So 20.12. 19:30",
+   "spieltag": 14
   }
  ],
  "teams": {
@@ -3030,18 +3037,29 @@
      "prozent": 19
     }
    ],
-   "fraglich": [],
-   "ausfall": [
+   "fraglich": [
     {
      "name": "Satoshi Tanaka",
      "nr": "13",
-     "ampel": "rot",
-     "grund": "Krank - verpasst HSV (A)",
+     "ampel": "gelb",
+     "grund": "Krank",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Defensives Mittelfeld",
+     "prozent": 37
+    },
+    {
+     "name": "Luca Vozar",
+     "nr": "38",
+     "ampel": "gelb",
+     "grund": "Nach Oberschenkelverletzung - im Teamtraining",
      "news": "",
      "reihe": "mf",
      "pos": "Defensives Mittelfeld",
      "prozent": 0
-    },
+    }
+   ],
+   "ausfall": [
     {
      "name": "Junior Dina Ebimbe",
      "nr": "29",
@@ -3080,16 +3098,6 @@
      "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
-     "prozent": 0
-    },
-    {
-     "name": "Luca Vozar",
-     "nr": "38",
-     "ampel": "rot",
-     "grund": "Nach Oberschenkelverletzung - im Teamtraining, verpasst HSV (A)",
-     "news": "",
-     "reihe": "mf",
-     "pos": "Defensives Mittelfeld",
      "prozent": 0
     }
    ],
@@ -3347,6 +3355,26 @@
     ],
     "abw": [
      {
+      "name": "Mario Vušković",
+      "nr": "44",
+      "ampel": "gruen",
+      "grund": "Abwehrchef in der Dreierkette",
+      "news": "artikel/hsv-gegen-schalke-stange-stuermt-capaldo-ersetzt-omari-de721f0c86.html",
+      "reihe": "abw",
+      "pos": "Innenverteidiger",
+      "prozent": 95
+     },
+     {
+      "name": "Nicolás Capaldo",
+      "nr": "24",
+      "ampel": "gruen",
+      "grund": "Ersetzt Omari in der Dreierkette",
+      "news": "artikel/hsv-gegen-schalke-stange-stuermt-capaldo-ersetzt-omari-de721f0c86.html",
+      "reihe": "abw",
+      "pos": "Innenverteidiger",
+      "prozent": 95
+     },
+     {
       "name": "David Möller Wolfe",
       "nr": "3",
       "ampel": "gruen",
@@ -3367,16 +3395,6 @@
       "prozent": 87
      },
      {
-      "name": "Nicolás Capaldo",
-      "nr": "24",
-      "ampel": "gruen",
-      "grund": "7 von 8 Einsätzen in der Startelf · Ø 86 min · 4 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Innenverteidiger",
-      "prozent": 86
-     },
-     {
       "name": "Jordan Torunarigha",
       "nr": "23",
       "ampel": "gruen",
@@ -3385,16 +3403,6 @@
       "reihe": "abw",
       "pos": "Innenverteidiger",
       "prozent": 80
-     },
-     {
-      "name": "Zakaria El Ouahdi",
-      "nr": "7",
-      "ampel": "gruen",
-      "grund": "8 von 10 Einsätzen in der Startelf · Ø 76 min · 2 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Rechter Verteidiger",
-      "prozent": 69
      }
     ],
     "mf": [
@@ -3427,19 +3435,19 @@
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
       "prozent": 72
-     },
-     {
-      "name": "Fábio Vieira",
-      "nr": "20",
-      "ampel": "gruen",
-      "grund": "5 von 9 Einsätzen in der Startelf · Ø 56 min · 3 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Offensives Mittelfeld",
-      "prozent": 40
      }
     ],
     "st": [
+     {
+      "name": "Otto Stange",
+      "nr": "19",
+      "ampel": "gruen",
+      "grund": "Erste Startelf der Saison im Sturm",
+      "news": "artikel/hsv-gegen-schalke-stange-stuermt-capaldo-ersetzt-omari-de721f0c86.html",
+      "reihe": "st",
+      "pos": "Mittelstürmer",
+      "prozent": 95
+     },
      {
       "name": "Patson Daka",
       "nr": "27",
@@ -3454,14 +3462,14 @@
    },
    "bank": [
     {
-     "name": "Mario Vušković",
-     "nr": "44",
+     "name": "Zakaria El Ouahdi",
+     "nr": "7",
      "ampel": "gruen",
-     "grund": "2 von 2 Einsätzen in der Startelf · Ø 97 min · 10 Spiele ohne Einsatz",
+     "grund": "8 von 10 Einsätzen in der Startelf · Ø 76 min · 2 Spiele ohne Einsatz",
      "news": "",
      "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 62
+     "pos": "Rechter Verteidiger",
+     "prozent": 69
     },
     {
      "name": "Shafiq Nandja",
@@ -3472,6 +3480,16 @@
      "reihe": "abw",
      "pos": "Innenverteidiger",
      "prozent": 58
+    },
+    {
+     "name": "Fábio Vieira",
+     "nr": "20",
+     "ampel": "gruen",
+     "grund": "5 von 9 Einsätzen in der Startelf · Ø 56 min · 3 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Offensives Mittelfeld",
+     "prozent": 40
     },
     {
      "name": "Louis Lemke",
@@ -3530,8 +3548,8 @@
      "name": "Warmed Omari",
      "nr": "17",
      "ampel": "rot",
-     "grund": "Syndesmosebandriss im rechten Sprunggelenk",
-     "news": "artikel/hsv-omari-faellt-mit-syndesmosebandriss-laenger-aus-b393283767.html",
+     "grund": "Syndesmoseriss im rechten Sprunggelenk",
+     "news": "artikel/hsv-gegen-schalke-stange-stuermt-capaldo-ersetzt-omari-de721f0c86.html",
      "reihe": "abw",
      "pos": "Innenverteidiger",
      "prozent": 0
