@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:01:26.689291+00:00",
+  "updated": "2026-12-12T18:31:27.432344+00:00",
   "teuerste": [
     {
       "name": "Olise",
@@ -407,11 +407,11 @@
       "logo": "logos/frankfurt.png",
       "pos": "Torwart",
       "mw": 3150000,
-      "spiele": 12,
+      "spiele": 13,
       "tore": 0,
-      "pts": 61,
-      "ap": 5.08,
-      "eff": 19.4
+      "pts": 64,
+      "ap": 4.92,
+      "eff": 20.3
     },
     {
       "name": "Noll",
@@ -464,6 +464,18 @@
       "eff": 5.2
     },
     {
+      "name": "Ebnoutalib",
+      "klub": "Eintracht Frankfurt",
+      "logo": "logos/frankfurt.png",
+      "pos": "Sturm",
+      "mw": 16610000,
+      "spiele": 13,
+      "tore": 8,
+      "pts": 83,
+      "ap": 6.38,
+      "eff": 5.0
+    },
+    {
       "name": "Tietz",
       "klub": "1. FSV Mainz 05",
       "logo": "logos/mainz.png",
@@ -512,18 +524,6 @@
       "eff": 5.3
     },
     {
-      "name": "Ebnoutalib",
-      "klub": "Eintracht Frankfurt",
-      "logo": "logos/frankfurt.png",
-      "pos": "Sturm",
-      "mw": 16610000,
-      "spiele": 12,
-      "tore": 7,
-      "pts": 74,
-      "ap": 6.17,
-      "eff": 4.5
-    },
-    {
       "name": "Matanović",
       "klub": "Sport-Club Freiburg",
       "logo": "logos/freiburg.png",
@@ -553,11 +553,11 @@
       "logo": "logos/frankfurt.png",
       "pos": "Sturm",
       "mw": 23380000,
-      "spiele": 12,
+      "spiele": 13,
       "tore": 6,
-      "pts": 73,
-      "ap": 6.08,
-      "eff": 3.1
+      "pts": 74,
+      "ap": 5.69,
+      "eff": 3.2
     }
   ],
   "torwart": [
@@ -633,10 +633,10 @@
       "logo": "logos/frankfurt.png",
       "pos": "Torwart",
       "mw": 3150000,
-      "spiele": 12,
+      "spiele": 13,
       "tore": 0,
-      "pts": 61,
-      "ap": 5.08
+      "pts": 64,
+      "ap": 4.92
     },
     {
       "name": "Karius",
@@ -808,6 +808,17 @@
       "ap": 6.91
     },
     {
+      "name": "Neuhaus",
+      "klub": "Borussia M'gladbach",
+      "logo": "logos/gladbach.png",
+      "pos": "Mittelfeld",
+      "mw": 7290000,
+      "spiele": 10,
+      "tore": 2,
+      "pts": 64,
+      "ap": 6.4
+    },
+    {
       "name": "Gruda",
       "klub": "RB Leipzig",
       "logo": "logos/leipzig.png",
@@ -817,17 +828,6 @@
       "tore": 1,
       "pts": 69,
       "ap": 6.27
-    },
-    {
-      "name": "M. Eggestein",
-      "klub": "Sport-Club Freiburg",
-      "logo": "logos/freiburg.png",
-      "pos": "Mittelfeld",
-      "mw": 8860000,
-      "spiele": 12,
-      "tore": 4,
-      "pts": 75,
-      "ap": 6.25
     }
   ],
   "sturm": [
@@ -1290,14 +1290,6 @@
   ],
   "trend": [
     {
-      "name": "F. Nmecha",
-      "klub": "Borussia Dortmund",
-      "logo": "logos/dortmund.png",
-      "pos": "Mittelfeld",
-      "pts": 105,
-      "mw": 17870000
-    },
-    {
       "name": "Anton",
       "klub": "Borussia Dortmund",
       "logo": "logos/dortmund.png",
@@ -1306,12 +1298,20 @@
       "mw": 5170000
     },
     {
-      "name": "Tietz",
-      "klub": "1. FSV Mainz 05",
-      "logo": "logos/mainz.png",
-      "pos": "Sturm",
-      "pts": 80,
-      "mw": 11720000
+      "name": "F. Nmecha",
+      "klub": "Borussia Dortmund",
+      "logo": "logos/dortmund.png",
+      "pos": "Mittelfeld",
+      "pts": 105,
+      "mw": 17870000
+    },
+    {
+      "name": "Neuhaus",
+      "klub": "Borussia M'gladbach",
+      "logo": "logos/gladbach.png",
+      "pos": "Mittelfeld",
+      "pts": 54,
+      "mw": 7290000
     },
     {
       "name": "Baumgartner",
@@ -1338,28 +1338,28 @@
       "mw": 10330000
     },
     {
+      "name": "Veerman",
+      "klub": "Borussia Dortmund",
+      "logo": "logos/dortmund.png",
+      "pos": "Mittelfeld",
+      "pts": 51,
+      "mw": 9450000
+    },
+    {
+      "name": "Tietz",
+      "klub": "1. FSV Mainz 05",
+      "logo": "logos/mainz.png",
+      "pos": "Sturm",
+      "pts": 80,
+      "mw": 11720000
+    },
+    {
       "name": "Guirassy",
       "klub": "Borussia Dortmund",
       "logo": "logos/dortmund.png",
       "pos": "Sturm",
       "pts": 63,
       "mw": 18920000
-    },
-    {
-      "name": "Futkeu",
-      "klub": "SV Elversberg",
-      "logo": "logos/elversberg.png",
-      "pos": "Sturm",
-      "pts": 39,
-      "mw": 3620000
-    },
-    {
-      "name": "Rômulo",
-      "klub": "RB Leipzig",
-      "logo": "logos/leipzig.png",
-      "pos": "Sturm",
-      "pts": 70,
-      "mw": 14350000
     },
     {
       "name": "Onyeka",
@@ -1372,12 +1372,12 @@
   ],
   "aufsteigend": [
     {
-      "name": "Tah",
-      "klub": "FC Bayern München",
-      "logo": "logos/bayern.png",
-      "pos": "Abwehr",
-      "pts": 57,
-      "mw": 10300000
+      "name": "Batz",
+      "klub": "Borussia M'gladbach",
+      "logo": "logos/gladbach.png",
+      "pos": "Torwart",
+      "pts": 32,
+      "mw": 2490000
     },
     {
       "name": "S. El Mala",
@@ -1388,12 +1388,12 @@
       "mw": 10870000
     },
     {
-      "name": "Matsima",
-      "klub": "FC Augsburg",
-      "logo": "logos/augsburg.png",
-      "pos": "Abwehr",
-      "pts": 40,
-      "mw": 3620000
+      "name": "Krattenmacher",
+      "klub": "SV Elversberg",
+      "logo": "logos/elversberg.png",
+      "pos": "Mittelfeld",
+      "pts": 67,
+      "mw": 6250000
     },
     {
       "name": "Chaïbi",
@@ -1412,20 +1412,12 @@
       "mw": 18310000
     },
     {
-      "name": "Stage",
-      "klub": "SV Werder Bremen",
-      "logo": "logos/werder.png",
+      "name": "Stiller",
+      "klub": "VfB Stuttgart",
+      "logo": "logos/stuttgart.png",
       "pos": "Mittelfeld",
-      "pts": 0,
-      "mw": 5110000
-    },
-    {
-      "name": "Bischof",
-      "klub": "FC Bayern München",
-      "logo": "logos/bayern.png",
-      "pos": "Mittelfeld",
-      "pts": 54,
-      "mw": 12780000
+      "pts": 30,
+      "mw": 8190000
     },
     {
       "name": "Petkov",
@@ -1436,20 +1428,28 @@
       "mw": 4660000
     },
     {
-      "name": "Knauff",
-      "klub": "Eintracht Frankfurt",
-      "logo": "logos/frankfurt.png",
+      "name": "Beier",
+      "klub": "Borussia Dortmund",
+      "logo": "logos/dortmund.png",
       "pos": "Mittelfeld",
-      "pts": 42,
-      "mw": 7150000
+      "pts": 52,
+      "mw": 7210000
     },
     {
-      "name": "Demirović",
-      "klub": "VfB Stuttgart",
-      "logo": "logos/stuttgart.png",
+      "name": "Nkunku",
+      "klub": "RB Leipzig",
+      "logo": "logos/leipzig.png",
+      "pos": "Sturm",
+      "pts": 74,
+      "mw": 21880000
+    },
+    {
+      "name": "Bülter",
+      "klub": "1. FC Köln",
+      "logo": "logos/koeln.png",
       "pos": "Sturm",
       "pts": 54,
-      "mw": 9780000
+      "mw": 5670000
     }
   ],
   "rekorde": [
@@ -1461,15 +1461,6 @@
       "pts": 24,
       "tore": 3,
       "gegner": "SV Werder Bremen"
-    },
-    {
-      "name": "Bülter",
-      "klub": "1. FC Köln",
-      "logo": "logos/koeln.png",
-      "pos": "Sturm",
-      "pts": 21,
-      "tore": 3,
-      "gegner": "SV Elversberg"
     },
     {
       "name": "Luis Díaz",
@@ -1508,13 +1499,13 @@
       "gegner": "Eintracht Frankfurt"
     },
     {
-      "name": "Marino",
-      "klub": "SC Paderborn",
-      "logo": "logos/paderborn.png",
+      "name": "Bülter",
+      "klub": "1. FC Köln",
+      "logo": "logos/koeln.png",
       "pos": "Sturm",
-      "pts": 20,
+      "pts": 21,
       "tore": 3,
-      "gegner": "FC Schalke 04"
+      "gegner": "SV Elversberg"
     },
     {
       "name": "Y. Engelhardt",
@@ -1526,13 +1517,13 @@
       "gegner": "Borussia M'gladbach"
     },
     {
-      "name": "Bolin",
-      "klub": "Borussia M'gladbach",
-      "logo": "logos/gladbach.png",
-      "pos": "Mittelfeld",
-      "pts": 19,
-      "tore": 2,
-      "gegner": "SV Elversberg"
+      "name": "Marino",
+      "klub": "SC Paderborn",
+      "logo": "logos/paderborn.png",
+      "pos": "Sturm",
+      "pts": 20,
+      "tore": 3,
+      "gegner": "FC Schalke 04"
     },
     {
       "name": "Uzun",
@@ -1542,6 +1533,15 @@
       "pts": 19,
       "tore": 2,
       "gegner": "1. FSV Mainz 05"
+    },
+    {
+      "name": "Schick",
+      "klub": "Bayer 04 Leverkusen",
+      "logo": "logos/leverkusen.png",
+      "pos": "Sturm",
+      "pts": 19,
+      "tore": 1,
+      "gegner": "Borussia M'gladbach"
     }
   ]
 }
