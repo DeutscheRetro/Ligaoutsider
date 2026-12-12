@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:01:28.279195+00:00",
+  "updated": "2026-12-12T09:01:34.015041+00:00",
   "teuerste": [
     {
       "name": "Olise",
@@ -280,18 +280,6 @@
       "eff": 4.6
     },
     {
-      "name": "Kane",
-      "klub": "FC Bayern München",
-      "logo": "logos/bayern.png",
-      "pos": "Sturm",
-      "mw": 15110000,
-      "spiele": 10,
-      "tore": 4,
-      "pts": 79,
-      "ap": 7.9,
-      "eff": 5.2
-    },
-    {
       "name": "Kimmich",
       "klub": "FC Bayern München",
       "logo": "logos/bayern.png",
@@ -302,6 +290,18 @@
       "pts": 79,
       "ap": 7.9,
       "eff": 3.9
+    },
+    {
+      "name": "Kane",
+      "klub": "FC Bayern München",
+      "logo": "logos/bayern.png",
+      "pos": "Sturm",
+      "mw": 15110000,
+      "spiele": 10,
+      "tore": 4,
+      "pts": 79,
+      "ap": 7.9,
+      "eff": 5.2
     },
     {
       "name": "Aleix García",
@@ -628,22 +628,22 @@
       "ap": 5.25
     },
     {
-      "name": "Atubolu",
-      "klub": "Eintracht Frankfurt",
-      "logo": "logos/frankfurt.png",
+      "name": "Dahmen",
+      "klub": "FC Augsburg",
+      "logo": "logos/augsburg.png",
       "pos": "Torwart",
-      "mw": 3150000,
+      "mw": 2800000,
       "spiele": 12,
       "tore": 0,
       "pts": 61,
       "ap": 5.08
     },
     {
-      "name": "Dahmen",
-      "klub": "FC Augsburg",
-      "logo": "logos/augsburg.png",
+      "name": "Atubolu",
+      "klub": "Eintracht Frankfurt",
+      "logo": "logos/frankfurt.png",
       "pos": "Torwart",
-      "mw": 2800000,
+      "mw": 3150000,
       "spiele": 12,
       "tore": 0,
       "pts": 61,
@@ -685,17 +685,6 @@
       "ap": 7.58
     },
     {
-      "name": "N. Schlotterbeck",
-      "klub": "Borussia Dortmund",
-      "logo": "logos/dortmund.png",
-      "pos": "Abwehr",
-      "mw": 15110000,
-      "spiele": 10,
-      "tore": 1,
-      "pts": 60,
-      "ap": 6.0
-    },
-    {
       "name": "Ginter",
       "klub": "Sport-Club Freiburg",
       "logo": "logos/freiburg.png",
@@ -704,6 +693,17 @@
       "spiele": 12,
       "tore": 0,
       "pts": 72,
+      "ap": 6.0
+    },
+    {
+      "name": "N. Schlotterbeck",
+      "klub": "Borussia Dortmund",
+      "logo": "logos/dortmund.png",
+      "pos": "Abwehr",
+      "mw": 15110000,
+      "spiele": 10,
+      "tore": 1,
+      "pts": 60,
       "ap": 6.0
     },
     {
@@ -1298,12 +1298,12 @@
       "mw": 10230000
     },
     {
-      "name": "Røssing-Lelesiit",
+      "name": "Bornauw",
       "klub": "Hamburger SV",
       "logo": "logos/hsv.png",
-      "pos": "Sturm",
-      "pts": 25,
-      "mw": 3150000
+      "pos": "Abwehr",
+      "pts": 21,
+      "mw": 3700000
     },
     {
       "name": "Grønbæk",
@@ -1314,20 +1314,12 @@
       "mw": 8270000
     },
     {
-      "name": "Bornauw",
+      "name": "Røssing-Lelesiit",
       "klub": "Hamburger SV",
       "logo": "logos/hsv.png",
-      "pos": "Abwehr",
-      "pts": 21,
-      "mw": 3700000
-    },
-    {
-      "name": "Katić",
-      "klub": "FC Schalke 04",
-      "logo": "logos/schalke.png",
-      "pos": "Abwehr",
-      "pts": 44,
-      "mw": 3020000
+      "pos": "Sturm",
+      "pts": 25,
+      "mw": 3150000
     },
     {
       "name": "Gosens",
@@ -1338,20 +1330,28 @@
       "mw": 3960000
     },
     {
+      "name": "Kohr",
+      "klub": "1. FSV Mainz 05",
+      "logo": "logos/mainz.png",
+      "pos": "Abwehr",
+      "pts": 2,
+      "mw": 840000
+    },
+    {
+      "name": "Katić",
+      "klub": "FC Schalke 04",
+      "logo": "logos/schalke.png",
+      "pos": "Abwehr",
+      "pts": 44,
+      "mw": 3020000
+    },
+    {
       "name": "Moore",
       "klub": "1. FC Köln",
       "logo": "logos/koeln.png",
       "pos": "Mittelfeld",
       "pts": 34,
       "mw": 4790000
-    },
-    {
-      "name": "Karaman",
-      "klub": "FC Schalke 04",
-      "logo": "logos/schalke.png",
-      "pos": "Mittelfeld",
-      "pts": 36,
-      "mw": 4290000
     },
     {
       "name": "Ryerson",
@@ -1362,70 +1362,62 @@
       "mw": 4430000
     },
     {
-      "name": "Claude-Maurice",
-      "klub": "FC Augsburg",
-      "logo": "logos/augsburg.png",
+      "name": "Karaman",
+      "klub": "FC Schalke 04",
+      "logo": "logos/schalke.png",
       "pos": "Mittelfeld",
-      "pts": 42,
-      "mw": 7780000
+      "pts": 36,
+      "mw": 4290000
     }
   ],
   "aufsteigend": [
     {
-      "name": "Götze",
-      "klub": "Eintracht Frankfurt",
-      "logo": "logos/frankfurt.png",
-      "pos": "Mittelfeld",
-      "pts": 15,
-      "mw": 1240000
-    },
-    {
-      "name": "Ayhan",
-      "klub": "FC Schalke 04",
-      "logo": "logos/schalke.png",
+      "name": "Can",
+      "klub": "Borussia Dortmund",
+      "logo": "logos/dortmund.png",
       "pos": "Abwehr",
       "pts": 0,
-      "mw": 1180000
+      "mw": 570000
     },
     {
-      "name": "Sylla",
-      "klub": "FC Schalke 04",
-      "logo": "logos/schalke.png",
-      "pos": "Sturm",
-      "pts": 12,
-      "mw": 1760000
-    },
-    {
-      "name": "Kuruçay",
-      "klub": "FC Schalke 04",
-      "logo": "logos/schalke.png",
-      "pos": "Abwehr",
-      "pts": 54,
-      "mw": 4640000
-    },
-    {
-      "name": "Burger",
-      "klub": "TSG Hoffenheim",
-      "logo": "logos/hoffenheim.png",
-      "pos": "Mittelfeld",
-      "pts": 39,
-      "mw": 5550000
-    },
-    {
-      "name": "Muheim",
+      "name": "El Ouahdi",
       "klub": "Hamburger SV",
       "logo": "logos/hsv.png",
       "pos": "Abwehr",
-      "pts": 44,
-      "mw": 3450000
+      "pts": 30,
+      "mw": 3020000
     },
     {
-      "name": "Kim",
+      "name": "El-Faouzi",
+      "klub": "FC Schalke 04",
+      "logo": "logos/schalke.png",
+      "pos": "Mittelfeld",
+      "pts": 14,
+      "mw": 1910000
+    },
+    {
+      "name": "Machida",
+      "klub": "TSG Hoffenheim",
+      "logo": "logos/hoffenheim.png",
+      "pos": "Abwehr",
+      "pts": 47,
+      "mw": 4520000
+    },
+    {
+      "name": "Kane",
       "klub": "FC Bayern München",
       "logo": "logos/bayern.png",
-      "pos": "Abwehr",
-      "pts": 44,
-      "mw": 5690000
+      "pos": "Sturm",
+      "pts": 79,
+      "mw": 15110000
+    },
+    {
+      "name": "Matanović",
+      "klub": "Sport-Club Freiburg",
+      "logo": "logos/freiburg.png",
+      "pos": "Sturm",
+      "pts": 86,
+      "mw": 16910000
     },
     {
       "name": "Maza",
@@ -1436,12 +1428,20 @@
       "mw": 14910000
     },
     {
-      "name": "Stage",
-      "klub": "SV Werder Bremen",
-      "logo": "logos/werder.png",
-      "pos": "Mittelfeld",
-      "pts": 0,
-      "mw": 5110000
+      "name": "Chabot",
+      "klub": "VfB Stuttgart",
+      "logo": "logos/stuttgart.png",
+      "pos": "Abwehr",
+      "pts": 59,
+      "mw": 4480000
+    },
+    {
+      "name": "Demirović",
+      "klub": "VfB Stuttgart",
+      "logo": "logos/stuttgart.png",
+      "pos": "Sturm",
+      "pts": 54,
+      "mw": 9780000
     },
     {
       "name": "Hwang",
