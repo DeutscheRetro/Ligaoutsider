@@ -1,26 +1,26 @@
 {
-  "ts": "20261128_0601",
-  "ingested": 103,
-  "s2_pre_filter": 24,
-  "s3_relevance": 11,
+  "ts": "20261213_0101",
+  "ingested": 90,
+  "s2_pre_filter": 15,
+  "s3_relevance": 8,
   "s4_dedup_early": 0,
-  "gesammelt": 66,
-  "geschichten_neu": 53,
-  "s5_archiv_doppelt": 1,
-  "s5_zusammengefuehrt": 0,
-  "s6_aussortiert": 37,
+  "gesammelt": 64,
+  "geschichten_neu": 47,
+  "s5_archiv_doppelt": 4,
+  "s5_zusammengefuehrt": 1,
+  "s6_aussortiert": 36,
   "s7_geschrieben": 2,
-  "s7_verworfen": 14,
-  "s5_fulltext_fail": 17,
+  "s7_verworfen": 4,
+  "s5_fulltext_fail": 22,
   "s8_qa_rejected": 1,
   "published": 0,
-  "s5_ohne_bezug": 1,
-  "s5_randthema": 3,
+  "s5_ohne_bezug": 2,
+  "s5_randthema": 2,
   "kosten": {
     "lauf_usd": 0.0,
-    "lauf_budget_usd": 0.6709,
+    "lauf_budget_usd": 0.1278,
     "heute_usd": 0.0,
-    "monat_usd": 2.2007,
+    "monat_usd": 0.0,
     "monatsbudget_usd": 23.0,
     "aufrufe": {
       "konferenz (abo)": {
@@ -28,7 +28,7 @@
         "usd": 0.0
       },
       "dublette (abo)": {
-        "anzahl": 19,
+        "anzahl": 8,
         "usd": 0.0
       },
       "schreiben (abo)": {
@@ -42,26 +42,26 @@
       "konferenz": {
         "aufrufe": 1,
         "ein": 10,
-        "cache_schreiben": 5823,
+        "cache_schreiben": 6139,
         "cache_lesen": 0,
-        "aus": 15165,
-        "api_wert_usd": 0.0875
+        "aus": 10620,
+        "api_wert_usd": 0.0654
       },
       "dublette": {
-        "aufrufe": 19,
-        "ein": 38,
-        "cache_schreiben": 24458,
+        "aufrufe": 8,
+        "ein": 16,
+        "cache_schreiben": 9875,
         "cache_lesen": 0,
-        "aus": 2896,
-        "api_wert_usd": 0.127
+        "aus": 248,
+        "api_wert_usd": 0.042
       },
       "schreiben": {
         "aufrufe": 2,
         "ein": 4,
-        "cache_schreiben": 12602,
+        "cache_schreiben": 13977,
         "cache_lesen": 1362,
-        "aus": 2046,
-        "api_wert_usd": 0.071
+        "aus": 1715,
+        "api_wert_usd": 0.0732
       }
     }
   }
