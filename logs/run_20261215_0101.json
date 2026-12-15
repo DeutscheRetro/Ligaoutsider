@@ -1,26 +1,26 @@
 {
-  "ts": "20261130_0601",
-  "ingested": 115,
-  "s2_pre_filter": 17,
-  "s3_relevance": 14,
+  "ts": "20261215_0101",
+  "ingested": 61,
+  "s2_pre_filter": 10,
+  "s3_relevance": 15,
   "s4_dedup_early": 0,
-  "gesammelt": 81,
-  "geschichten_neu": 58,
-  "s5_archiv_doppelt": 5,
-  "s5_zusammengefuehrt": 0,
-  "s6_aussortiert": 44,
+  "gesammelt": 34,
+  "geschichten_neu": 27,
+  "s5_archiv_doppelt": 2,
+  "s5_zusammengefuehrt": 1,
+  "s6_aussortiert": 13,
   "s7_geschrieben": 1,
   "s7_verworfen": 9,
-  "s5_fulltext_fail": 22,
-  "s8_qa_rejected": 0,
-  "published": 1,
-  "s5_ohne_bezug": 2,
-  "s5_randthema": 7,
+  "s5_fulltext_fail": 15,
+  "s8_qa_rejected": 1,
+  "published": 0,
+  "s5_ohne_bezug": 1,
+  "s5_randthema": 2,
   "kosten": {
     "lauf_usd": 0.0,
-    "lauf_budget_usd": 1.8908,
+    "lauf_budget_usd": 0.0958,
     "heute_usd": 0.0,
-    "monat_usd": 2.2007,
+    "monat_usd": 0.0,
     "monatsbudget_usd": 23.0,
     "aufrufe": {
       "konferenz (abo)": {
@@ -28,7 +28,7 @@
         "usd": 0.0
       },
       "dublette (abo)": {
-        "anzahl": 12,
+        "anzahl": 13,
         "usd": 0.0
       },
       "schreiben (abo)": {
@@ -42,26 +42,26 @@
       "konferenz": {
         "aufrufe": 1,
         "ein": 10,
-        "cache_schreiben": 6738,
+        "cache_schreiben": 4480,
         "cache_lesen": 0,
-        "aus": 16285,
-        "api_wert_usd": 0.0949
+        "aus": 8870,
+        "api_wert_usd": 0.0533
       },
       "dublette": {
-        "aufrufe": 12,
-        "ein": 24,
-        "cache_schreiben": 14425,
+        "aufrufe": 13,
+        "ein": 26,
+        "cache_schreiben": 17522,
         "cache_lesen": 0,
-        "aus": 1673,
-        "api_wert_usd": 0.0744
+        "aus": 2005,
+        "api_wert_usd": 0.09
       },
       "schreiben": {
         "aufrufe": 1,
         "ein": 2,
-        "cache_schreiben": 6540,
+        "cache_schreiben": 7468,
         "cache_lesen": 0,
-        "aus": 1154,
-        "api_wert_usd": 0.0377
+        "aus": 1369,
+        "api_wert_usd": 0.0436
       }
     }
   }
