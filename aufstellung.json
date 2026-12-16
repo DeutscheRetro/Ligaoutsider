@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:02:02.255637+00:00",
+ "updated": "2026-12-16T05:02:01.836362+00:00",
  "spieltag": 14,
  "partien": [
   {
@@ -703,7 +703,7 @@
      "name": "Emre Can",
      "nr": "23",
      "ampel": "rot",
-     "grund": "Nach Kreuzbandriss - im Aufbau, Comeback im Januar geplant",
+     "grund": "Nach Kreuzbandriss - im Aufbau, Comeback Ende Januar bis Anfang Februar",
      "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
@@ -990,7 +990,7 @@
       "name": "Dennis Seimen",
       "nr": "41",
       "ampel": "gelb",
-      "grund": "Muskuläre Probleme - Hoffnung auf Rückkehr gegen SCF (A)",
+      "grund": "Muskuläre Probleme - zurück im Training, Hoffnung auf Rückkehr gegen SCF (A)",
       "news": "",
       "reihe": "tw",
       "pos": "Torwart",
@@ -1397,12 +1397,12 @@
      {
       "name": "Noah Atubolu",
       "nr": "1",
-      "ampel": "gruen",
-      "grund": "13 von 13 Einsätzen in der Startelf · Ø 96 min",
+      "ampel": "gelb",
+      "grund": "Krank - fehlt im Teamtraining",
       "news": "",
       "reihe": "tw",
       "pos": "Torwart",
-      "prozent": 83
+      "prozent": 60
      }
     ],
     "abw": [
@@ -1985,16 +1985,6 @@
      "prozent": 0
     },
     {
-     "name": "Moussa Ndiaye",
-     "nr": "16",
-     "ampel": "rot",
-     "grund": "hartnäckige Leistenprobleme",
-     "news": "artikel/werder-gegen-leverkusen-deman-fehlt-arthur-und-gruell-vor-startelf-d1f9eb4f95.html",
-     "reihe": "abw",
-     "pos": "Linker Verteidiger",
-     "prozent": 0
-    },
-    {
      "name": "Salim Musah",
      "nr": "29",
      "ampel": "rot",
@@ -2002,6 +1992,16 @@
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
+     "prozent": 0
+    },
+    {
+     "name": "Moussa Ndiaye",
+     "nr": "16",
+     "ampel": "rot",
+     "grund": "hartnäckige Leistenprobleme",
+     "news": "artikel/werder-gegen-leverkusen-deman-fehlt-arthur-und-gruell-vor-startelf-d1f9eb4f95.html",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
      "prozent": 0
     }
    ]
@@ -2404,16 +2404,6 @@
      "prozent": 0
     },
     {
-     "name": "Albian Hajdari",
-     "nr": "21",
-     "ampel": "rot",
-     "grund": "Verletzung am Meniskus - Rückkehr im Januar/Februar erwartet",
-     "news": "",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 0
-    },
-    {
      "name": "Valentin Gendrey",
      "nr": "15",
      "ampel": "rot",
@@ -2421,6 +2411,16 @@
      "news": "",
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
+     "prozent": 0
+    },
+    {
+     "name": "Albian Hajdari",
+     "nr": "21",
+     "ampel": "rot",
+     "grund": "Verletzung am Meniskus - Rückkehr im Januar/Februar erwartet",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
      "prozent": 0
     },
     {
@@ -2542,38 +2542,28 @@
       "prozent": 97
      },
      {
-      "name": "Mikey Moore",
-      "nr": "47",
-      "ampel": "gelb",
-      "grund": "Oberschenkelprobleme, Trainingsabbruch",
-      "news": "artikel/koeln-moore-bricht-training-ab-lochoshvili-fehlt-a5267350e1.html",
-      "reihe": "st",
-      "pos": "Rechtsaußen",
-      "prozent": 60
-     },
-     {
       "name": "Linton Maina",
       "nr": "37",
-      "ampel": "gelb",
-      "grund": "Schlag auf den Zeh, optimistisch",
-      "news": "artikel/maina-gibt-nach-zeh-blessur-entwarnung-fuer-spiel-gegen-leipzig-4275c08e25.html",
+      "ampel": "gruen",
+      "grund": "11 von 13 Einsätzen in der Startelf · Ø 73 min",
+      "news": "",
       "reihe": "st",
       "pos": "Rechtsaußen",
-      "prozent": 60
+      "prozent": 94
+     },
+     {
+      "name": "Ragnar Ache",
+      "nr": "9",
+      "ampel": "gruen",
+      "grund": "2 von 7 Einsätzen in der Startelf · Ø 39 min · 6 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "st",
+      "pos": "Mittelstürmer",
+      "prozent": 80
      }
     ]
    },
    "bank": [
-    {
-     "name": "Ragnar Ache",
-     "nr": "9",
-     "ampel": "gruen",
-     "grund": "2 von 7 Einsätzen in der Startelf · Ø 39 min · 6 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "st",
-     "pos": "Mittelstürmer",
-     "prozent": 46
-    },
     {
      "name": "Gideon Mensah",
      "nr": "14",
@@ -2605,7 +2595,18 @@
      "prozent": 18
     }
    ],
-   "fraglich": [],
+   "fraglich": [
+    {
+     "name": "Mikey Moore",
+     "nr": "47",
+     "ampel": "gelb",
+     "grund": "Oberschenkelprobleme, Trainingsabbruch",
+     "news": "artikel/koeln-moore-bricht-training-ab-lochoshvili-fehlt-a5267350e1.html",
+     "reihe": "st",
+     "pos": "Rechtsaußen",
+     "prozent": 34
+    }
+   ],
    "ausfall": [
     {
      "name": "Marvin Schwäbe",
@@ -3509,16 +3510,6 @@
     ],
     "abw": [
      {
-      "name": "Joe Scally",
-      "nr": "29",
-      "ampel": "gruen",
-      "grund": "12 von 13 Einsätzen in der Startelf · Ø 85 min",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Rechter Verteidiger",
-      "prozent": 97
-     },
-     {
       "name": "Kevin Diks",
       "nr": "4",
       "ampel": "gruen",
@@ -3526,6 +3517,16 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
+      "prozent": 97
+     },
+     {
+      "name": "Joe Scally",
+      "nr": "29",
+      "ampel": "gruen",
+      "grund": "12 von 13 Einsätzen in der Startelf · Ø 85 min",
+      "news": "",
+      "reihe": "abw",
+      "pos": "Rechter Verteidiger",
       "prozent": 97
      },
      {
@@ -3699,16 +3700,6 @@
      "prozent": 0
     },
     {
-     "name": "Jan Leszczynski",
-     "nr": "5",
-     "ampel": "rot",
-     "grund": "verletzt oder nicht verfügbar",
-     "news": "artikel/frankfurt-in-gladbach-ebnoutalib-und-burkardt-stuermen-koch-fehlt-ae5b253ba0.html",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 0
-    },
-    {
      "name": "Daiki Hashioka",
      "nr": "14",
      "ampel": "rot",
@@ -3716,6 +3707,16 @@
      "news": "artikel/frankfurt-in-gladbach-ebnoutalib-und-burkardt-stuermen-koch-fehlt-ae5b253ba0.html",
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
+     "prozent": 0
+    },
+    {
+     "name": "Jan Leszczynski",
+     "nr": "5",
+     "ampel": "rot",
+     "grund": "verletzt oder nicht verfügbar",
+     "news": "artikel/frankfurt-in-gladbach-ebnoutalib-und-burkardt-stuermen-koch-fehlt-ae5b253ba0.html",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
      "prozent": 0
     }
    ]
@@ -3943,16 +3944,6 @@
      "prozent": 0
     },
     {
-     "name": "Stanley Nsoki",
-     "nr": "34",
-     "ampel": "rot",
-     "grund": "Laut Bericht nicht einsatzfähig in Stuttgart",
-     "news": "artikel/union-in-stuttgart-wohl-ohne-khedira-juranovic-nsoki-skov-und-uduokhai-ca81024e34.html",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 0
-    },
-    {
      "name": "Robert Skov",
      "nr": "24",
      "ampel": "rot",
@@ -3960,6 +3951,16 @@
      "news": "artikel/union-in-stuttgart-wohl-ohne-khedira-juranovic-nsoki-skov-und-uduokhai-ca81024e34.html",
      "reihe": "mf",
      "pos": "Linkes Mittelfeld",
+     "prozent": 0
+    },
+    {
+     "name": "Stanley Nsoki",
+     "nr": "34",
+     "ampel": "rot",
+     "grund": "Laut Bericht nicht einsatzfähig in Stuttgart",
+     "news": "artikel/union-in-stuttgart-wohl-ohne-khedira-juranovic-nsoki-skov-und-uduokhai-ca81024e34.html",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
      "prozent": 0
     },
     {
