@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:03:44.529280+00:00",
+ "updated": "2026-12-17T18:32:16.180106+00:00",
  "spieltag": 14,
  "partien": [
   {
@@ -160,29 +160,19 @@
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
       "prozent": 85
+     },
+     {
+      "name": "Lennart Karl",
+      "nr": "42",
+      "ampel": "gelb",
+      "grund": "Training vorzeitig beendet, Grund unklar",
+      "news": "artikel/karl-bricht-training-ab-bayern-bangt-vor-werder-um-den-fluegelspieler-0052db39dc.html",
+      "reihe": "mf",
+      "pos": "Offensives Mittelfeld",
+      "prozent": 60
      }
     ],
     "st": [
-     {
-      "name": "Noah Codjo-Evora",
-      "nr": "36",
-      "ampel": "gruen",
-      "grund": "3 von 4 Einsätzen in der Startelf · Ø 60 min · 9 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "st",
-      "pos": "Mittelstürmer",
-      "prozent": 63
-     },
-     {
-      "name": "Serge Gnabry",
-      "nr": "7",
-      "ampel": "gruen",
-      "grund": "nach Ausfall zurück, zunächst Bank",
-      "news": "artikel/bayern-bei-hoffenheim-ohne-olise-kane-und-neuer-666140964a.html",
-      "reihe": "st",
-      "pos": "Hängende Spitze",
-      "prozent": 54
-     },
      {
       "name": "Luis Díaz",
       "nr": "14",
@@ -191,7 +181,17 @@
       "news": "",
       "reihe": "st",
       "pos": "Linksaußen",
-      "prozent": 54
+      "prozent": 88
+     },
+     {
+      "name": "Noah Codjo-Evora",
+      "nr": "36",
+      "ampel": "gruen",
+      "grund": "3 von 4 Einsätzen in der Startelf · Ø 60 min · 9 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "st",
+      "pos": "Mittelstürmer",
+      "prozent": 29
      }
     ]
    },
@@ -225,19 +225,19 @@
      "reihe": "abw",
      "pos": "Rechter Verteidiger",
      "prozent": 29
+    },
+    {
+     "name": "Serge Gnabry",
+     "nr": "7",
+     "ampel": "gruen",
+     "grund": "nach Ausfall zurück, zunächst Bank",
+     "news": "artikel/bayern-bei-hoffenheim-ohne-olise-kane-und-neuer-666140964a.html",
+     "reihe": "st",
+     "pos": "Hängende Spitze",
+     "prozent": 20
     }
    ],
    "fraglich": [
-    {
-     "name": "Lennart Karl",
-     "nr": "42",
-     "ampel": "gelb",
-     "grund": "Training vorzeitig beendet, Grund unklar",
-     "news": "artikel/karl-bricht-training-ab-bayern-bangt-vor-werder-um-den-fluegelspieler-0052db39dc.html",
-     "reihe": "mf",
-     "pos": "Offensives Mittelfeld",
-     "prozent": 33
-    },
     {
      "name": "Michael Olise",
      "nr": "17",
@@ -246,7 +246,7 @@
      "news": "artikel/olise-im-formtief-hoffmann-sieht-frust-beim-bayern-star-aa05bbe692.html",
      "reihe": "st",
      "pos": "Rechtsaußen",
-     "prozent": 26
+     "prozent": 13
     }
    ],
    "ausfall": [
@@ -2871,19 +2871,18 @@
      "prozent": 12
     }
    ],
-   "fraglich": [
+   "fraglich": [],
+   "ausfall": [
     {
      "name": "Mattes Hansen",
      "nr": "22",
-     "ampel": "gelb",
-     "grund": "Kopfverletzung - fehlt im Teamtraining, fraglich für FCA (A)",
-     "news": "",
+     "ampel": "rot",
+     "grund": "Gehirnerschütterung aus dem Elversberg-Spiel",
+     "news": "artikel/paderborn-muss-gegen-augsburg-auf-mattes-hansen-verzichten-8fc566034b.html",
      "reihe": "abw",
      "pos": "Innenverteidiger",
-     "prozent": 14
-    }
-   ],
-   "ausfall": [
+     "prozent": 0
+    },
     {
      "name": "Laurin Curda",
      "nr": "17",
