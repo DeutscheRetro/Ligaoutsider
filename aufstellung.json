@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-20T18:31:45.202826+00:00",
- "spieltag": 14,
+ "updated": "2026-12-20T20:01:39.705966+00:00",
+ "spieltag": 15,
  "partien": [
-  {
-   "heim": "FC Schalke 04",
-   "gast": "Borussia Mönchengladbach",
-   "anstoss": "2026-12-20T19:30:00",
-   "anstoss_text": "So 20.12. 19:30",
-   "spieltag": 14
-  },
   {
    "heim": "Borussia Dortmund",
    "gast": "1. FSV Mainz 05",
@@ -1101,16 +1094,6 @@
     ],
     "mf": [
      {
-      "name": "Angelo Stiller",
-      "nr": "6",
-      "ampel": "gruen",
-      "grund": "9 von 10 Einsätzen in der Startelf · Ø 82 min · 3 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "mf",
-      "pos": "Defensives Mittelfeld",
-      "prozent": 92
-     },
-     {
       "name": "Atakan Karazor",
       "nr": "16",
       "ampel": "gruen",
@@ -1161,6 +1144,16 @@
       "reihe": "st",
       "pos": "Mittelstürmer",
       "prozent": 76
+     },
+     {
+      "name": "Jamie Leweling",
+      "nr": "18",
+      "ampel": "gruen",
+      "grund": "7 von 13 Einsätzen in der Startelf · Ø 54 min",
+      "news": "",
+      "reihe": "st",
+      "pos": "Rechtsaußen",
+      "prozent": 58
      }
     ]
    },
@@ -1174,16 +1167,6 @@
      "reihe": "tw",
      "pos": "Torwart",
      "prozent": 72
-    },
-    {
-     "name": "Jamie Leweling",
-     "nr": "18",
-     "ampel": "gruen",
-     "grund": "7 von 13 Einsätzen in der Startelf · Ø 54 min",
-     "news": "",
-     "reihe": "st",
-     "pos": "Rechtsaußen",
-     "prozent": 58
     },
     {
      "name": "Bilal El Khannouss",
@@ -1248,6 +1231,16 @@
    ],
    "fraglich": [],
    "ausfall": [
+    {
+     "name": "Angelo Stiller",
+     "nr": "6",
+     "ampel": "rot",
+     "grund": "fehlt laut Kickbase",
+     "news": "",
+     "reihe": "mf",
+     "pos": "Defensives Mittelfeld",
+     "prozent": 0
+    },
     {
      "name": "Jeff Chabot",
      "nr": "24",
@@ -2761,56 +2754,7 @@
      "pos": "Zentrales Mittelfeld",
      "prozent": 0
     }
-   ],
-   "offiziell": {
-    "anstoss": "2026-12-20T17:30:00",
-    "elf": [
-     {
-      "pos": "GK",
-      "name": "Oliver Baumann"
-     },
-     {
-      "pos": "DL",
-      "name": "Mats Rots"
-     },
-     {
-      "pos": "DC",
-      "name": "Robin Hranac"
-     },
-     {
-      "pos": "DC",
-      "name": "Koki Machida"
-     },
-     {
-      "pos": "DR",
-      "name": "Vladimír Coufal"
-     },
-     {
-      "pos": "ML",
-      "name": "Adam Daghim"
-     },
-     {
-      "pos": "MC",
-      "name": "Leon Avdullahu"
-     },
-     {
-      "pos": "MC",
-      "name": "Patrick Wimmer"
-     },
-     {
-      "pos": "MR",
-      "name": "Bambasé Conté"
-     },
-     {
-      "pos": "AMC",
-      "name": "Fisnik Asllani"
-     },
-     {
-      "pos": "FW",
-      "name": "Adam Hlozek"
-     }
-    ]
-   }
+   ]
   },
   "SC Paderborn 07": {
    "logo": "logos/paderborn.png",
@@ -3037,9 +2981,7 @@
   "FC Schalke 04": {
    "logo": "logos/schalke.png",
    "formation": "",
-   "quellen": [
-    "rotowire"
-   ],
+   "quellen": [],
    "formation_quelle": "",
    "elf": {
     "tw": [
@@ -3051,7 +2993,7 @@
       "news": "",
       "reihe": "tw",
       "pos": "Torwart",
-      "prozent": 97
+      "prozent": 95
      }
     ],
     "abw": [
@@ -3063,7 +3005,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 97
+      "prozent": 95
      },
      {
       "name": "Hasan Kurucay",
@@ -3073,7 +3015,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 97
+      "prozent": 95
      },
      {
       "name": "Mertcan Ayhan",
@@ -3083,17 +3025,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 73
-     },
-     {
-      "name": "Adrian Gantenbein",
-      "nr": "17",
-      "ampel": "gruen",
-      "grund": "2 von 4 Einsätzen in der Startelf · Ø 43 min · 9 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Rechter Verteidiger",
-      "prozent": 66
+      "prozent": 36
      }
     ],
     "mf": [
@@ -3105,7 +3037,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 97
+      "prozent": 95
      },
      {
       "name": "Kenan Karaman",
@@ -3115,7 +3047,17 @@
       "news": "",
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
-      "prozent": 97
+      "prozent": 92
+     },
+     {
+      "name": "Adil Aouchiche",
+      "nr": "24",
+      "ampel": "gruen",
+      "grund": "11 von 12 Einsätzen in der Startelf · Ø 79 min · 1 Spiel ohne Einsatz",
+      "news": "",
+      "reihe": "mf",
+      "pos": "Offensives Mittelfeld",
+      "prozent": 85
      },
      {
       "name": "Dejan Ljubicic",
@@ -3125,7 +3067,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Defensives Mittelfeld",
-      "prozent": 92
+      "prozent": 82
      },
      {
       "name": "Satoshi Tanaka",
@@ -3135,10 +3077,20 @@
       "news": "",
       "reihe": "mf",
       "pos": "Defensives Mittelfeld",
-      "prozent": 89
+      "prozent": 73
      }
     ],
     "st": [
+     {
+      "name": "Junior Adamu",
+      "nr": "20",
+      "ampel": "gruen",
+      "grund": "7 von 11 Einsätzen in der Startelf · Ø 56 min · 2 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "st",
+      "pos": "Mittelstürmer",
+      "prozent": 50
+     },
      {
       "name": "Moussa Sylla",
       "nr": "9",
@@ -3147,40 +3099,20 @@
       "news": "",
       "reihe": "st",
       "pos": "Mittelstürmer",
-      "prozent": 77
-     },
-     {
-      "name": "Hee-chan Hwang",
-      "nr": "7",
-      "ampel": "gruen",
-      "grund": "5 von 11 Einsätzen in der Startelf · Ø 54 min · 2 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "st",
-      "pos": "Mittelstürmer",
-      "prozent": 73
+      "prozent": 44
      }
     ]
    },
    "bank": [
     {
-     "name": "Adil Aouchiche",
-     "nr": "24",
+     "name": "Hee-chan Hwang",
+     "nr": "7",
      "ampel": "gruen",
-     "grund": "11 von 12 Einsätzen in der Startelf · Ø 79 min · 1 Spiel ohne Einsatz",
-     "news": "",
-     "reihe": "mf",
-     "pos": "Offensives Mittelfeld",
-     "prozent": 37
-    },
-    {
-     "name": "Junior Adamu",
-     "nr": "20",
-     "ampel": "gruen",
-     "grund": "7 von 11 Einsätzen in der Startelf · Ø 56 min · 2 Spiele ohne Einsatz",
+     "grund": "5 von 11 Einsätzen in der Startelf · Ø 54 min · 2 Spiele ohne Einsatz",
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 22
+     "prozent": 35
     },
     {
      "name": "Edin Dzeko",
@@ -3190,40 +3122,20 @@
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 11
+     "prozent": 23
+    },
+    {
+     "name": "Adrian Gantenbein",
+     "nr": "17",
+     "ampel": "gruen",
+     "grund": "2 von 4 Einsätzen in der Startelf · Ø 43 min · 9 Spiele ohne Einsatz",
+     "news": "",
+     "reihe": "abw",
+     "pos": "Rechter Verteidiger",
+     "prozent": 18
     }
    ],
    "fraglich": [
-    {
-     "name": "Timo Becker",
-     "nr": "5",
-     "ampel": "gelb",
-     "grund": "Grippe",
-     "news": "artikel/schalke-vor-gladbach-gosens-und-becker-wackeln-5fd73412af.html",
-     "reihe": "abw",
-     "pos": "Innenverteidiger",
-     "prozent": 18
-    },
-    {
-     "name": "Robin Gosens",
-     "nr": "8",
-     "ampel": "gelb",
-     "grund": "nicht näher genannte Probleme",
-     "news": "artikel/schalke-vor-gladbach-gosens-und-becker-wackeln-5fd73412af.html",
-     "reihe": "abw",
-     "pos": "Linker Verteidiger",
-     "prozent": 17
-    },
-    {
-     "name": "Vitalie Becker",
-     "nr": "33",
-     "ampel": "gelb",
-     "grund": "Grippe",
-     "news": "artikel/schalke-vor-gladbach-gosens-und-becker-wackeln-5fd73412af.html",
-     "reihe": "abw",
-     "pos": "Linker Verteidiger",
-     "prozent": 12
-    },
     {
      "name": "Ron Schallenberg",
      "nr": "6",
@@ -3232,10 +3144,30 @@
      "news": "artikel/schallenberg-zurueck-im-training-vertrag-auf-schalke-laeuft-aus-ca082217f8.html",
      "reihe": "mf",
      "pos": "Defensives Mittelfeld",
-     "prozent": 6
+     "prozent": 10
     }
    ],
    "ausfall": [
+    {
+     "name": "Robin Gosens",
+     "nr": "8",
+     "ampel": "rot",
+     "grund": "Knieproblem",
+     "news": "artikel/schalke-gegen-gladbach-kleindienst-und-itakura-starten-1df9ac4521.html",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
+     "prozent": 0
+    },
+    {
+     "name": "Vitalie Becker",
+     "nr": "33",
+     "ampel": "rot",
+     "grund": "Erkrankung",
+     "news": "artikel/schalke-gegen-gladbach-kleindienst-und-itakura-starten-1df9ac4521.html",
+     "reihe": "abw",
+     "pos": "Linker Verteidiger",
+     "prozent": 0
+    },
     {
      "name": "Junior Dina Ebimbe",
      "nr": "29",
@@ -3244,6 +3176,16 @@
      "news": "artikel/schalke-becker-loest-problem-auf-der-rechten-seite-a4fcc82b9a.html",
      "reihe": "mf",
      "pos": "Rechtes Mittelfeld",
+     "prozent": 0
+    },
+    {
+     "name": "Timo Becker",
+     "nr": "5",
+     "ampel": "rot",
+     "grund": "Erkrankung",
+     "news": "artikel/schalke-gegen-gladbach-kleindienst-und-itakura-starten-1df9ac4521.html",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
      "prozent": 0
     },
     {
@@ -3260,7 +3202,7 @@
      "name": "Maximilian Wöber",
      "nr": "39",
      "ampel": "rot",
-     "grund": "Oberschenkelverletzung - Rückkehr vsl. am 31.12.2026",
+     "grund": "Oberschenkelprobleme - absolviert Laufeinheit",
      "news": "",
      "reihe": "abw",
      "pos": "Innenverteidiger",
@@ -3781,25 +3723,33 @@
   },
   "Borussia Mönchengladbach": {
    "logo": "logos/gladbach.png",
-   "formation": "",
-   "quellen": [
-    "rotowire"
-   ],
-   "formation_quelle": "",
+   "formation": "3-4-2-1",
+   "quellen": [],
+   "formation_quelle": "artikel/schalke-gegen-gladbach-kleindienst-und-itakura-starten-1df9ac4521.html",
    "elf": {
     "tw": [
      {
-      "name": "Daniel Batz",
-      "nr": "33",
+      "name": "Moritz Nicolas",
+      "nr": "1",
       "ampel": "gruen",
-      "grund": "6 von 6 Einsätzen in der Startelf · Ø 96 min · 7 Spiele ohne Einsatz",
+      "grund": "7 von 7 Einsätzen in der Startelf · Ø 98 min · 6 Spiele ohne Einsatz",
       "news": "",
       "reihe": "tw",
       "pos": "Torwart",
-      "prozent": 97
+      "prozent": 95
      }
     ],
     "abw": [
+     {
+      "name": "Ko Itakura",
+      "nr": "6",
+      "ampel": "gruen",
+      "grund": "Startelf im Spiel auf Schalke",
+      "news": "artikel/schalke-gegen-gladbach-kleindienst-und-itakura-starten-1df9ac4521.html",
+      "reihe": "abw",
+      "pos": "Innenverteidiger",
+      "prozent": 95
+     },
      {
       "name": "Joe Scally",
       "nr": "29",
@@ -3808,7 +3758,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Rechter Verteidiger",
-      "prozent": 97
+      "prozent": 93
      },
      {
       "name": "Kevin Diks",
@@ -3818,7 +3768,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 96
+      "prozent": 91
      },
      {
       "name": "Fabio Chiarodia",
@@ -3828,17 +3778,7 @@
       "news": "",
       "reihe": "abw",
       "pos": "Innenverteidiger",
-      "prozent": 91
-     },
-     {
-      "name": "Ko Itakura",
-      "nr": "6",
-      "ampel": "gruen",
-      "grund": "5 von 7 Einsätzen in der Startelf · Ø 65 min · 6 Spiele ohne Einsatz",
-      "news": "",
-      "reihe": "abw",
-      "pos": "Innenverteidiger",
-      "prozent": 72
+      "prozent": 78
      }
     ],
     "mf": [
@@ -3850,7 +3790,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Zentrales Mittelfeld",
-      "prozent": 96
+      "prozent": 89
      },
      {
       "name": "Zento Uno",
@@ -3860,7 +3800,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Defensives Mittelfeld",
-      "prozent": 90
+      "prozent": 75
      },
      {
       "name": "Wael Mohya",
@@ -3870,17 +3810,7 @@
       "news": "",
       "reihe": "mf",
       "pos": "Offensives Mittelfeld",
-      "prozent": 87
-     },
-     {
-      "name": "Jens Castrop",
-      "nr": "17",
-      "ampel": "gelb",
-      "grund": "Belastungssteuerung, vorzeitig aus Training",
-      "news": "artikel/gladbach-sander-fehlt-erneut-castrop-verlaesst-training-vorzeitig-2db5ba2c0f.html",
-      "reihe": "mf",
-      "pos": "Zentrales Mittelfeld",
-      "prozent": 60
+      "prozent": 69
      }
     ],
     "st": [
@@ -3888,11 +3818,21 @@
       "name": "Tim Kleindienst",
       "nr": "11",
       "ampel": "gruen",
-      "grund": "Startelf gegen Schalke winkt, maximal 70 Minuten",
-      "news": "artikel/gladbach-torflaute-im-sturm-kleindienst-vor-startelf-rueckkehr-244c4cbbef.html",
+      "grund": "Startelf im Spiel auf Schalke",
+      "news": "artikel/schalke-gegen-gladbach-kleindienst-und-itakura-starten-1df9ac4521.html",
       "reihe": "st",
       "pos": "Mittelstürmer",
-      "prozent": 97
+      "prozent": 95
+     },
+     {
+      "name": "Hugo Bolin",
+      "nr": "38",
+      "ampel": "gruen",
+      "grund": "7 von 9 Einsätzen in der Startelf · Ø 71 min · 4 Spiele ohne Einsatz",
+      "news": "",
+      "reihe": "st",
+      "pos": "Linksaußen",
+      "prozent": 67
      },
      {
       "name": "Franck Honorat",
@@ -3902,30 +3842,20 @@
       "news": "",
       "reihe": "st",
       "pos": "Rechtsaußen",
-      "prozent": 79
+      "prozent": 51
      }
     ]
    },
    "bank": [
     {
-     "name": "Moritz Nicolas",
-     "nr": "1",
+     "name": "Daniel Batz",
+     "nr": "33",
      "ampel": "gruen",
-     "grund": "7 von 7 Einsätzen in der Startelf · Ø 98 min · 6 Spiele ohne Einsatz",
+     "grund": "6 von 6 Einsätzen in der Startelf · Ø 96 min · 7 Spiele ohne Einsatz",
      "news": "",
      "reihe": "tw",
      "pos": "Torwart",
-     "prozent": 41
-    },
-    {
-     "name": "Hugo Bolin",
-     "nr": "38",
-     "ampel": "gruen",
-     "grund": "7 von 9 Einsätzen in der Startelf · Ø 71 min · 4 Spiele ohne Einsatz",
-     "news": "",
-     "reihe": "st",
-     "pos": "Linksaußen",
-     "prozent": 30
+     "prozent": 92
     },
     {
      "name": "Shuto Machino",
@@ -3935,7 +3865,7 @@
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 23
+     "prozent": 51
     },
     {
      "name": "Robin Hack",
@@ -3945,7 +3875,7 @@
      "news": "",
      "reihe": "st",
      "pos": "Linksaußen",
-     "prozent": 19
+     "prozent": 41
     },
     {
      "name": "Isac Lidberg",
@@ -3955,7 +3885,7 @@
      "news": "",
      "reihe": "st",
      "pos": "Mittelstürmer",
-     "prozent": 16
+     "prozent": 33
     },
     {
      "name": "Kevin Stöger",
@@ -3965,7 +3895,7 @@
      "news": "",
      "reihe": "mf",
      "pos": "Offensives Mittelfeld",
-     "prozent": 10
+     "prozent": 20
     },
     {
      "name": "David Herold",
@@ -3975,7 +3905,17 @@
      "news": "",
      "reihe": "abw",
      "pos": "Linker Verteidiger",
-     "prozent": 10
+     "prozent": 20
+    },
+    {
+     "name": "Jan Leszczynski",
+     "nr": "5",
+     "ampel": "gruen",
+     "grund": "nach gut zwei Monaten Pause zurück",
+     "news": "artikel/gladbach-leszczynski-vor-rueckkehr-sander-gegen-schalke-fraglich-23591e3f0d.html",
+     "reihe": "abw",
+     "pos": "Innenverteidiger",
+     "prozent": 14
     }
    ],
    "fraglich": [
@@ -3987,7 +3927,17 @@
      "news": "artikel/gladbach-leszczynski-vor-rueckkehr-sander-gegen-schalke-fraglich-23591e3f0d.html",
      "reihe": "mf",
      "pos": "Defensives Mittelfeld",
-     "prozent": 22
+     "prozent": 50
+    },
+    {
+     "name": "Jens Castrop",
+     "nr": "17",
+     "ampel": "gelb",
+     "grund": "Belastungssteuerung, vorzeitig aus Training",
+     "news": "artikel/gladbach-sander-fehlt-erneut-castrop-verlaesst-training-vorzeitig-2db5ba2c0f.html",
+     "reihe": "mf",
+     "pos": "Zentrales Mittelfeld",
+     "prozent": 18
     }
    ],
    "ausfall": [
@@ -4332,56 +4282,7 @@
      "pos": "Rechter Verteidiger",
      "prozent": 0
     }
-   ],
-   "offiziell": {
-    "anstoss": "2026-12-20T17:30:00",
-    "elf": [
-     {
-      "pos": "GK",
-      "name": "Frederik Rönnow"
-     },
-     {
-      "pos": "DC",
-      "name": "Marvin Friedrich"
-     },
-     {
-      "pos": "DC",
-      "name": "Zeno Van Den Bosch"
-     },
-     {
-      "pos": "DC",
-      "name": "Leopold Querfeld"
-     },
-     {
-      "pos": "ML",
-      "name": "Tom Rothe"
-     },
-     {
-      "pos": "MC",
-      "name": "Aljoscha Kemlein"
-     },
-     {
-      "pos": "MC",
-      "name": "Michel Aebischer"
-     },
-     {
-      "pos": "MC",
-      "name": "Woo-yeong Jeong"
-     },
-     {
-      "pos": "MR",
-      "name": "Christopher Trimmel"
-     },
-     {
-      "pos": "FW",
-      "name": "Emmanuel Latte Lath"
-     },
-     {
-      "pos": "FW",
-      "name": "Andrej Ilic"
-     }
-    ]
-   }
+   ]
   }
  }
 }
